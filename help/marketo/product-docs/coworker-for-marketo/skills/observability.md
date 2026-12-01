@@ -4,14 +4,14 @@ title: 가시성
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 2529742d787a4cf42c21f983ee4ca3926b7fe5cf
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '1159'
+source-wordcount: '1160'
 ht-degree: 0%
 ---
 # 가시성 {#observability}
 
-Marketo 인스턴스의 활동을 이해하기 위해 일반 언어로 질문합니다. 예를 들어, 사용자 필드를 변경한 사항, 캠페인이 수행되지 않았거나 실행되지 않은 이유, 누군가가 목록에 참여한 방법, 이메일이 전달되었는지 또는 실행 예정인 사항 등이 있습니다.
+개인의 필드 변경 사항, 캠페인이 왜 수행되었거나 수행되지 않았는지, 어떤 사람이 목록에 참여했는지, 이메일이 전달되었는지 또는 실행이 예약되었는지 등 Marketo Engage 환경의 활동을 이해하기 위해 일반 언어로 질문할 수 있습니다.
 
 ## 가시성 스킬 정보 {#about-the-observability-skill}
 

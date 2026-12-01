@@ -26,9 +26,9 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '608'
 ht-degree: 10%
 ---
 # 릴리스 노트: 2026년 11월 {#release-notes-nov-26}
@@ -52,6 +52,16 @@ Adobe Dynamic Chat에 대한 릴리스 정보는 [여기에서 확인](/help/mar
    <td><strong>개인 수준의 전자 메일 추적</strong>: 개인 수준 전자 메일 추적 재정의를 사용하면 개별 사용자에 대한 전자 메일 열기 및 클릭 추적을 제어할 수 있습니다. 동의 및 개인 정보 보호 요구 사항을 지원합니다.</td>
    <td>릴리스됨</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">개인 수준에서 이메일 추적</a></td>
+  </tr>
+  <tr>
+   <td> </td>
+   <td> </td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><strong>가시성 기술</strong>: Marketo Engage 환경의 활동을 이해하기 위해 일반 언어로 질문합니다(예: 개인의 분야를 변경한 사항, 캠페인이 수행되었거나 수행되지 않은 이유 등).</td>
+   <td>릴리스됨</td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">가시성</a></td>
   </tr>
   <tr>
    <td> </td>
@@ -103,8 +113,8 @@ Adobe Dynamic Chat에 대한 릴리스 정보는 [여기에서 확인](/help/mar
 
 * **클래식 UI 사용 중단**: 이제 Marketo Engage 인터페이스에서 보다 깔끔하고 현대적인 환경을 위해 업데이트된 메뉴, 아이콘 및 레이아웃을 포함하여 새로운 디자인을 제공합니다. 이 업데이트는 시각적 업데이트일 뿐이며 기존 기능이나 워크플로는 변경되지 않습니다. 현재 드롭다운 메뉴를 사용하여 클래식 인터페이스와 새로 고침된 인터페이스 사이를 전환할 수 있지만, 클래식 인터페이스는 2027년 1월 릴리스가 끝날 때까지 중단됩니다(정확한 날짜는 곧 결정 예정).
 
-* **웹에서 Grab 이미지 사용 중단**: 최신 보안 및 개인 정보 보호 모범 사례를 준수하기 위해 [웹에서 Grab 이미지 사용 중단](https://experienceleague.adobe.com/ko/docs/marketo/using/product-docs/demand-generation/images-and-files/grab-the-images-from-a-web-page){target="_blank"} 기능은 11월 릴리스부터 더 이상 사용되지 않습니다.
+* **웹에서 Grab 이미지 사용 중단**: 최신 보안 및 개인 정보 보호 모범 사례를 준수하기 위해 [웹에서 Grab 이미지 사용 중단](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/images-and-files/grab-the-images-from-a-web-page){target="_blank"} 기능은 11월 릴리스부터 더 이상 사용되지 않습니다.
 
 * **사용자 지정 활동 특성에 대한 API 이름 제한**: 이제 API 또는 UI를 통해 만든 사용자 지정 활동 특성에 대한 API 이름에는 영숫자와 밑줄만 포함될 수 있으며 영숫자로 시작해야 합니다.
 
-* **잠재 고객 활동 가져오기 및 잠재 고객 변경 가져오기**: 2026년 9월 30일부터 대상 목록에 10,000개 이상의 잠재 고객이 포함된 경우 `listId` 매개 변수를 포함하는 잠재 고객 가져오기 활동 또는 잠재 고객 변경 가져오기 엔드포인트에 대한 호출이 1003 오류 코드(대상 정적 목록에 레코드가 너무 많음을 나타냄)로 실패하기 시작했습니다. 자세한 내용은 [마이그레이션 안내서](https://experienceleague.adobe.com/ko/docs/marketo-developer/marketo/rest/lead-database/migration){target="_blank"}를 참조하십시오.
+* **잠재 고객 활동 가져오기 및 잠재 고객 변경 가져오기**: 2026년 9월 30일부터 대상 목록에 10,000개 이상의 잠재 고객이 포함된 경우 `listId` 매개 변수를 포함하는 잠재 고객 가져오기 활동 또는 잠재 고객 변경 가져오기 엔드포인트에 대한 호출이 1003 오류 코드(대상 정적 목록에 레코드가 너무 많음을 나타냄)로 실패하기 시작했습니다. 자세한 내용은 [마이그레이션 안내서](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/rest/lead-database/migration){target="_blank"}를 참조하십시오.
