@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '83'
 ht-degree: 4%
@@ -35,27 +35,23 @@ Marketo에서 [!DNL Level 3 Web Meeting] 등록 및 출석을 관리합니다.
 
 1. 내 Marketo에서 **[!UICONTROL Admin]**&#x200B;을(를) 클릭합니다.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-1.png)
-
 1. **[!UICONTROL LaunchPoint]**&#x200B;를 클릭합니다.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-2.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-1.png)
 
 1. **[!UICONTROL New]**&#x200B;을(를) 선택한 다음 **[!UICONTROL New Service]**&#x200B;을(를) 선택합니다.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-3.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-2.png)
 
 1. **[!UICONTROL Display Name]** 입력. **[!UICONTROL Service]**&#x200B;에서 **[!UICONTROL Level 3 Web Meeting]**&#x200B;을(를) 선택합니다.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-4.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-3.png)
 
 1. **[!UICONTROL Access Number]**, **[!UICONTROL Access Code]** 및 **[!UICONTROL Passcode]**&#x200B;을(를) 입력한 다음 **[!UICONTROL Create]**&#x200B;을(를) 클릭합니다.
 
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-5.png)
+   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-4.png)
 
-[!DNL Level 3 Web Meeting] 계정이 이제 Marketo과 동기화되었습니다!
-
-![](assets/add-level-three-web-meeting-as-a-launchpoint-service-6.png)
+[!DNL Level 3 Web Meeting] 계정이 이제 Marketo과 동기화되었습니다.
 
 >[!MORELIKETHIS]
 >

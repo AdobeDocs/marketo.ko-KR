@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '287'
 ht-degree: 5%
@@ -47,15 +47,13 @@ ht-degree: 5%
 
 1. 내 Marketo에서 **[!UICONTROL Admin]**&#x200B;을(를) 클릭합니다.
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-1.png)
-
 1. **[!UICONTROL LaunchPoint]**&#x200B;를 선택합니다.
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-2.png)
+   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-1.png)
 
 1. **[!UICONTROL New]** 드롭다운을 클릭하고 **[!UICONTROL New Service]**&#x200B;를 선택합니다.
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-3.png)
+   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-2.png)
 
 1. **[!UICONTROL Display Name]**&#x200B;을(를) 입력하고 **[!UICONTROL Google AdWords]**&#x200B;을(를) 선택하십시오.
 

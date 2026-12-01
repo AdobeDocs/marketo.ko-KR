@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '656'
 ht-degree: 4%
@@ -41,15 +41,13 @@ Marketo의 사용자 지정 JavaScript 추적 코드([!DNL Munchkin])는 웹 사
 
 1. 내 Marketo에서 **[!UICONTROL Admin]**&#x200B;을(를) 클릭합니다.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-1.png)
-
 1. **[!UICONTROL Munchkin]**&#x200B;를 클릭합니다.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-2.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-1.png)
 
 1. **[!UICONTROL Tracking Code Type]**&#x200B;에 대해 **[!UICONTROL Asynchronous]**&#x200B;을(를) 선택하십시오.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-3.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-2.png)
 
    >[!NOTE]
    >
@@ -57,7 +55,7 @@ Marketo의 사용자 지정 JavaScript 추적 코드([!DNL Munchkin])는 웹 사
 
 1. JavaScript 추적 코드를 복사하여 웹 사이트에 추가합니다.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-4.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-3.png)
 
    >[!CAUTION]
    >
@@ -69,8 +67,6 @@ Marketo의 사용자 지정 JavaScript 추적 코드([!DNL Munchkin])는 웹 사
 
    최상의 결과를 얻으려면 비동기 [!DNL Munchkin] 코드를 사용하여 페이지의 `<head>` 요소 내부에 배치하십시오. 단순 코드(권장되지 않음)를 사용하는 경우 `</body>` 태그 바로 앞에 있습니다.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-5.png)
-
    >[!TIP]
    >
    >많은 양의 트래픽(즉, 매월 수십만 건의 방문)이 표시되는 사이트의 경우 익명의 사용자를 추적하지 않도록 선택하는 것이 좋습니다. [자세히 알아보기](https://experienceleague.adobe.com/ko/docs/marketo-developer/marketo/javascriptapi/leadtracking/lead-tracking){target="_blank"}
@@ -81,35 +77,27 @@ Marketo 계정에서 Workspaces를 사용하는 경우 작업 공간에 해당�
 
 1. 내 Marketo에서 **[!UICONTROL Admin]**&#x200B;을(를) 클릭합니다.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-6.png)
-
 1. **[!UICONTROL Munchkin]**&#x200B;를 클릭합니다.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-7.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-4.png)
 
-1. 추적할 웹 페이지에 적합한 작업 영역을 선택합니다.
+1. 추적할 웹 페이지에 적합한 작업 영역을 선택합니다. **[!UICONTROL Tracking Code Type]**&#x200B;에 대해 **[!UICONTROL Asynchronous]**&#x200B;를 선택합니다.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-8.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-5.png)
 
    >[!NOTE]
    >
    >특수 작업 영역 [!DNL Munchkin] 코드를 사용하지 않으면 계정 설정 시 생성된 기본 파티션에 사용자가 할당됩니다. 기본적으로 이름이 &#39;[!UICONTROL Default]&#39;이지만 이 이름이 변경되었을 수 있습니다.
 
-1. **[!UICONTROL Tracking Code Type]**&#x200B;에 대해 **[!UICONTROL Asynchronous]**&#x200B;을(를) 선택하십시오.
-
-   ![](assets/add-munchkin-tracking-code-to-your-website-9.png)
-
 1. JavaScript 추적 코드를 복사하여 웹 사이트에 추가합니다.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-10.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-6.png)
 
    >[!CAUTION]
    >
    >이 스크린샷에 표시된 코드를 사용하지 마십시오. 계정에 표시되는 고유 코드를 사용해야 합니다.
 
 1. `<head>` 요소의 웹 페이지에 추적 코드를 배치합니다. 이 페이지를 방문하는 새 사용자가 이 파티션에 할당됩니다.
-
-   ![](assets/add-munchkin-tracking-code-to-your-website-11.png)
 
    >[!CAUTION]
    >
@@ -135,23 +123,27 @@ Marketo 계정에서 Workspaces를 사용하는 경우 작업 공간에 해당�
 
 1. [!DNL My Marketo]에서 **[!UICONTROL Analytics]** 타일을 클릭합니다.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-12.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-7.png)
 
 1. **[!UICONTROL Web Page Activity]**&#x200B;를 클릭합니다.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-13.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-8.png)
 
-1. **[!UICONTROL Setup]** 탭을 클릭하고 **[!UICONTROL Activity Source]**&#x200B;을(를) 두 번 클릭합니다.
+1. **[!UICONTROL Setup]** 탭을 클릭합니다.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-14.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-9.png)
+
+1. **[!UICONTROL Activity Source]**&#x200B;을(를) 두 번 클릭합니다.
+
+   ![](assets/add-munchkin-tracking-code-to-your-website-10.png)
 
 1. [!UICONTROL Activity Source]을(를) **[!UICONTROL Anonymous Visitors (including ISPs)]**(으)로 변경하고 **[!UICONTROL Apply]**&#x200B;을(를) 클릭합니다.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-15.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-11.png)
 
 1. **[!UICONTROL Report]** 탭을 클릭합니다.
 
-   ![](assets/add-munchkin-tracking-code-to-your-website-16.png)
+   ![](assets/add-munchkin-tracking-code-to-your-website-12.png)
 
    >[!NOTE]
    >
