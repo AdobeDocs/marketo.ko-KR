@@ -4,7 +4,7 @@ title: Surface 인사이트
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 93860bbe8ed1d8396c0d97692fe45609932cc060
+source-git-commit: 3b17378e0bddc10239dd9370ee0d6038312a4cd6
 workflow-type: tm+mt
 source-wordcount: '1250'
 ht-degree: 1%
@@ -142,9 +142,9 @@ Coworker에서 에셋 데이터를 아직 사용할 수 없다고 하면 구독�
 - &quot;웨비나 프로그램의 성공당 비용을 표시합니다.&quot;
 - &quot;어떤 프로그램이 가장 많은 영향을 미쳤습니까?&quot;
 
-### 잠재 고객 데이터베이스 {#lead-database}
+### 개인/잠재 고객 데이터베이스 {#database}
 
-- &quot;잠재 고객 데이터베이스 요약: 마케팅 가능 대 옵트아웃 대 유효하지 않음.&quot;
+- &quot;내 데이터베이스 요약: 마케팅 가능 대 옵트아웃 대 유효하지 않음.&quot;
 - &quot;내 단서는 어디서 오는거지?&quot;
 - &quot;잘못된 이메일 비율이 가장 낮은 소스는 무엇입니까?&quot;
 - &quot;지난 12개월 동안 월간 신규 리드&quot;
