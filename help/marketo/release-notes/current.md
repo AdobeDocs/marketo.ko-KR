@@ -26,9 +26,9 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '608'
 ht-degree: 10%
 ---
 # 릴리스 노트: 2026년 11월 {#release-notes-nov-26}
@@ -52,6 +52,16 @@ Adobe Dynamic Chat에 대한 릴리스 정보는 [여기에서 확인](/help/mar
    <td><strong>개인 수준의 전자 메일 추적</strong>: 개인 수준 전자 메일 추적 재정의를 사용하면 개별 사용자에 대한 전자 메일 열기 및 클릭 추적을 제어할 수 있습니다. 동의 및 개인 정보 보호 요구 사항을 지원합니다.</td>
    <td>릴리스됨</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">개인 수준에서 이메일 추적</a></td>
+  </tr>
+  <tr>
+   <td> </td>
+   <td> </td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><strong>가시성 기술</strong>: Marketo Engage 환경의 활동을 이해하기 위해 일반 언어로 질문합니다(예: 개인의 분야를 변경한 사항, 캠페인이 수행되었거나 수행되지 않은 이유 등).</td>
+   <td>릴리스됨</td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">가시성</a></td>
   </tr>
   <tr>
    <td> </td>

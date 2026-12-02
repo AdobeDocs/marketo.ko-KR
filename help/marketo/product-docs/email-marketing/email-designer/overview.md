@@ -1,8 +1,8 @@
 ---
 solution: Marketo Engage
 product: marketo
-description: 이메일 Designer 및 드래그 앤 드롭 편집기에 대해 알아봅니다. 생산성 향상을 위해 Marketo Engage에서 이메일 템플릿을 만들고 사용자 지정합니다.
-title: 개요
+description: 이메일 Designer의 드래그 앤 드롭 인터페이스, 기본 제공 템플릿, 모듈 및 브랜드 테마와 여기에 액세스하고 지금 시작하는 방법에 대해 알아봅니다.
+title: 이메일 디자이너 개요
 feature: Email Designer
 exl-id: d31ce148-1feb-411e-bd10-453a6c7878fb
 TQID: 'https://experienceleague.adobe.com/cw1syg5OvYwuB1v-MnQEmW7NB5-A5TnkBn-bnxEzFgw'
@@ -34,22 +34,20 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '672'
-ht-degree: 89%
+source-wordcount: '670'
+ht-degree: 34%
 ---
 # 이메일 디자이너 개요 {#overview}
 
-새로운 Adobe Marketo Engage 이메일 디자이너에 오신 것을 환영합니다.
-
-이메일 디자이너는 표준 기본 템플릿과 함께 시각적 드래그 앤 드롭 편집기를 제공함으로써 생산성 및 효율성을 개선하는 향상된 이메일 및 이메일 템플릿 생성 경험을 제공하기 위한 Marketo Engage의 혁신적 최신 기술입니다. 공급업체에 비용을 들이지 않고도 맞춤형 이메일 템플릿을 쉽게 만들 수 있습니다.
+이메일 Designer은 시각적 드래그 앤 드롭 인터페이스와 생산성 및 효율성을 개선하는 기본 제공 표준 템플릿을 사용하여 기존 이메일 편집기에 대한 현대적인 대안을 제공합니다. 외부 공급업체에 비용을 지불하지 않고도 사내에서 이메일 템플릿을 만들고 사용자 정의할 수 있습니다.
 
 ## 액세스 방법 {#how-to-access}
 
 +++이메일 디자이너 액세스 방법을 알아보십시오.
 
-새 이메일 디자이너에 액세스하려면 Marketo Engage 구독을 [Adobe IMS(Identity Management System)](https://experienceleague.adobe.com/ko/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)로 마이그레이션해야 합니다. 아직 마이그레이션하지 않았으며 빠른 처리를 요청하려면 Adobe 계정 팀(계정 관리자) 또는 [Marketo 지원](https://nation.marketo.com/t5/support/ct-p/Support)에 문의하십시오.
+이메일 Designer에 액세스하려면 Marketo Engage 구독을 [Adobe IMS(Identity Management System)](https://experienceleague.adobe.com/ko/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)&#x200B;(으)로 마이그레이션해야 합니다. 아직 마이그레이션되지 않은 경우 Adobe 계정 팀(계정 관리자) 또는 [Marketo 지원](https://nation.marketo.com/t5/support/ct-p/Support)에 문의하십시오.
 
 ### 사용자 추가 {#add-users}
 
@@ -71,43 +69,45 @@ ht-degree: 89%
 
 ### 시작 {#getting-started}
 
-* [이메일 작성](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md){target="_blank"}: 새 편집기에서 이메일을 만들고 디자인하고 참조하는 방법에 대해 알아봅니다.
+[전자 메일 작성](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md){target="_blank"} 문서에는 시작하는 데 필요한 모든 내용이 포함되어 있습니다. 이메일 Designer에서 이메일을 만들고, 디자인하고, 참조하는 방법을 알아봅니다.
 
-* [이메일 템플릿 작성](/help/marketo/product-docs/email-marketing/email-designer/email-template-authoring.md){target="_blank"}: 새 편집기에서 이메일 템플릿을 만들고 디자인하고 액세스하는 방법에 대해 알아봅니다.
+**다른 유용한 시작 문서**
+
+* [이메일 템플릿 작성](/help/marketo/product-docs/email-marketing/email-designer/email-template-authoring.md){target="_blank"}: 이메일 Designer에서 이메일 템플릿을 만들고 디자인하고 액세스하는 방법을 알아봅니다.
 
 * [조각](/help/marketo/product-docs/email-marketing/email-designer/fragments.md){target="_blank"}: 시각적 콘텐츠 조각을 만들고 이메일 및 이메일 템플릿에 재사용 가능한 구성 요소로 사용하는 방법에 대해 알아봅니다.
 
-### 새로운 기능 {#new-features}
+### 최신 기능 {#latest-features}
 
-* [이미지를 HTML 전환기로](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}: 호환되는 이메일의 PNG/JPEG 이미지 파일을 업로드하면 새 이메일 디자이너에서 사용할 수 있도록 HTML로 자동 전환됩니다.
+* [모듈](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}: 모듈 라이브러리에 액세스: 이메일 어셈블리를 가속화하고 커뮤니케이션 전반에 걸쳐 디자인 일관성을 향상시키기 위해 설계된 사용 준비가 완료된 전체 구조의 콘텐츠 블록입니다.
+
+* [HTML으로 이미지 변환](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}: 전자 메일의 호환 PNG/JPEG 이미지 파일을 업로드하면 전자 메일 Designer에서 사용할 수 있도록 자동으로 HTML으로 변환됩니다.
 
 * [브랜드 테마](/help/marketo/product-docs/email-marketing/email-designer/brands/brand-themes.md){target="_blank"}: Marketo Engage 내에서 브랜드 테마를 정의합니다. 브랜드 일관성을 위해 스타일링 구성을 이메일 템플릿 및 기타 이메일 자산 전반에 걸쳐 재사용 및 적용할 수 있습니다.
 
-* [템플릿 가져오기](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}: 클래식 이메일 편집기에서 이메일 템플릿을 가져와 Design Studio의 새 이메일 디자이너와 호환되는 템플릿을 만듭니다.
-
-* [조건부 콘텐츠](/help/marketo/product-docs/email-marketing/email-designer/conditional-content.md){target="_blank"}: 새로운 이메일 디자이너를 위한 패리티 기능을 통해 토큰을 넘어 이메일 개인화를 수행할 수 있습니다.
+* [템플릿 가져오기](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}: 기존 전자 메일 편집기에서 전자 메일 템플릿을 가져와서 Design Studio에서 전자 메일 Designer과 호환되는 템플릿을 만드십시오.
 
 ## FAQ {#faq}
 
-**클래식 전자 메일 편집기는 언제 사용되지 않습니까?**
+**레거시 전자 메일 편집기가 언제 사용되지 않습니까?**
 
-클래식 편집기는 결국 더 이상 사용되지 않지만, 현재는 특정 날짜가 없습니다. 하지만 사용 중단 전에 _몇 달_&#x200B;개월 전에 알림이 표시됩니다.
+기존 이메일 편집기는 결국 더 이상 사용되지 않지만 현재는 특정 날짜가 없습니다. 사용 중단 전에 _몇 달_&#x200B;개월 전에 알림이 표시됩니다.
 
-**새 이메일 디자이너 이메일을 사용할 수 있는 프로그램은 무엇입니까?**
+**전자 메일 Designer 전자 메일을 사용할 수 있는 프로그램은 무엇입니까?**
 
-새 이메일 디자이너 이메일은 모든 프로그램에서 사용할 수 있습니다(대화형 웨비나 프로그램만 제외). 복제도 가능합니다.
+이메일 Designer 이메일은 모든 프로그램에서 액세스할 수 있습니다(대화형 웨비나 프로그램은 제외). 복제도 가능합니다.
 
-**기존 이메일 템플릿은 새 디자이너에서 작동합니까?**
+**기존 편집기의 전자 메일 템플릿이 전자 메일 Designer에서 작동합니까?**
 
-예. 하지만 [가져오기를 해야 합니다](/help/marketo/product-docs/email-marketing/email-designer/import-template.md).
+네, 하지만 먼저 수입해야 합니다. [방법을 알아보세요](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}.
 
-**새 디자이너 에셋을 다른 프로그램으로 쉽게 이동할 수 있습니까?**
+**전자 메일 Designer 자산을 다른 프로그램으로 쉽게 이동할 수 있습니까?**
 
 예!
 
-**새 이메일 디자이너에서 API를 통해 에셋을 편집할 수 있습니까?**
+**전자 메일 Designer에서 API를 통해 자산을 편집할 수 있습니까?**
 
-API를 통해 편집되는 에셋은 현재 새 이메일 디자이너에서 지원되지 않습니다.
+이메일 Designer은 현재 API를 통한 에셋 편집을 지원하지 않습니다.
 
 **브랜딩(글꼴, 로고, 색상)을 시행할 방법이 있습니까?**
 
@@ -115,20 +115,20 @@ API를 통해 편집되는 에셋은 현재 새 이메일 디자이너에서 지
 
 **템플릿 모듈을 사용자 정의 및 확장할 수 있도록 만들 예정입니까?**
 
-예, 물론입니다. WYSIWYG(보이는 것) 편집기로 더 자유롭게 사용자 지정할 수 있습니다.
+예. 모듈은 WYSIWYG(보이는 그대로) 편집기를 사용하여 보다 사용자 지정할 수 있습니다.
 
-**새 디자이너에서는 이메일 템플릿 생성 프로세스가 어떻게 작동합니까? 이것은 WYSIWYG입니까 아니면 HTML 지식이 필요합니까?**
+**전자 메일 Designer에서 전자 메일 템플릿 만들기 프로세스는 어떻게 작동합니까? 이것은 WYSIWYG입니까 아니면 HTML 지식이 필요합니까?**
 
-WYSIWYG이므로 HTML 지식이 필요하지 않습니다. 디자이너에서 템플릿을 쉽게 만들 수 있으므로 외부 웹 개발자의 필요성을 줄일 수 있습니다. 하지만 여전히 CSS를 업데이트하고 HTML을 통해 개별 섹션을 편집할 수 있습니다.
+WYSIWYG이므로 HTML 지식이 필요하지 않습니다. 이메일 Designer에서 템플릿을 쉽게 만들 수 있으므로 외부 웹 개발자의 필요성을 줄일 수 있습니다. 하지만 여전히 CSS를 업데이트하고 HTML을 통해 개별 섹션을 편집할 수 있습니다.
 
-**새 이메일 디자이너에서는 AMP 언어를 지원합니까?**
+**전자 메일 Designer에서 AMP 언어를 지원합니까?**
 
-지금은 AMP에 대한 지원이 없습니다.
+현재 AMP를 지원하지 않습니다.
 
 **Marketo Engage 구독이 IMS(Adobe Admin Console)로 마이그레이션되었는지 어떻게 알 수 있습니까?**
 
 [Adobe Experience Cloud](https://experiencecloud.adobe.com/){target="_blank"}를 통해 Marketo Engage에 로그인하면 구독이 마이그레이션됩니다.
 
-**새 이메일 디자이너에 사용할 수 있는 브라우저는 무엇입니까?**
+**전자 메일 Designer에 사용할 수 있는 브라우저는 무엇입니까?**
 
-현재는 Google Chrome, Apple Safari, Microsoft Edge 또는 Mozilla Firefox를 사용하는 것이 좋습니다.
+지금 Google Chrome, Apple Safari, Microsoft Edge 또는 Mozilla Firefox를 사용하는 것이 좋습니다.

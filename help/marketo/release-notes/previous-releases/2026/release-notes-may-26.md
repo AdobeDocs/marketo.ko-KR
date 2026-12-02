@@ -11,7 +11,7 @@ feature_v2:
 subfeature_v2:
   - id: af97ce94-35fa-4fa9-b85a-46b752ac4028
     internal-label: Release information
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
 source-wordcount: '805'
 ht-degree: 14%
@@ -55,7 +55,7 @@ Adobe Dynamic Chat에 대한 릴리스 정보는 [여기에서 확인](/help/mar
    <td> </td>
   </tr>
   <tr>
-   <td><strong>전자 메일 Designer - 전자 메일 조각에 대한 조건부 콘텐츠</strong>: <i>이전 전자 메일 편집기와 동일</i>. 이제 조각에 조건부 콘텐츠가 지원됩니다.</td>
+   <td><strong>이메일 Designer - 이메일 조각에 대한 조건부 콘텐츠</strong>: <i>기존 이메일 편집기와 동일</i>. 이제 조각에 조건부 콘텐츠가 지원됩니다.</td>
    <td>릴리스됨</td>
    <td>해당 사항 없음</td>
   </tr>
@@ -130,7 +130,7 @@ Adobe Dynamic Chat에 대한 릴리스 정보는 [여기에서 확인](/help/mar
 
 올해 초 Marketo에 남겨져 있던 관련 분야가 삭제됐다. 곧이어 특정 소셜 관련 리드 필드를 참조하는 API 요청에서 &quot;필드를 찾을 수 없음&quot; 오류가 반환되어 중단이 발생했습니다. 영향을 받은 필드를 다시 사용할 수 있게 된 후 서비스가 복원되었으므로 더 이상의 중단을 방지하기 위해 Marketo은 소셜 기능 사용 중단에서 소셜 필드를 영구적으로 분리했습니다(따라서 Marketo 계정에서 사용할 수 있게 됨). 사용자는 Marketo 소셜 관련 필드를 참조하는 API 쿼리 및 통합을 검토하고 이러한 필드가 지속적인 비즈니스 프로세스에 여전히 필요한지 확인하는 것이 좋습니다.
 
-* **부울 필드에 대한 API 병합 기능**: API 병합에서 부울 필드의 동작이 2026년 3월 릴리스에서 변경되었습니다. 이제 False 값은 해당 필드에 대한 값이 있는 것으로 올바르게 처리됩니다. 충돌하는 필드를 평가할 때는 null 값만 &quot;비어 있음&quot;으로 처리됩니다. 자세한 내용은 [이 커뮤니티 게시물](https://experienceleaguecommunities.adobe.com/adobe-marketo-engage-27/api-merge-functionality-for-boolean-fields-251219?profile.language=ko&lang=ko){target="_blank"}을 참조하세요.
+* **부울 필드에 대한 API 병합 기능**: API 병합에서 부울 필드의 동작이 2026년 3월 릴리스에서 변경되었습니다. 이제 False 값은 해당 필드에 대한 값이 있는 것으로 올바르게 처리됩니다. 충돌하는 필드를 평가할 때는 null 값만 &quot;비어 있음&quot;으로 처리됩니다. 자세한 내용은 [이 커뮤니티 게시물](https://experienceleaguecommunities.adobe.com/adobe-marketo-engage-27/api-merge-functionality-for-boolean-fields-251219?lang=ko){target="_blank"}을 참조하세요.
 
 * **Rest API &#39;access_token&#39; 매개 변수 사용 중단**: Marketo REST API 호출을 인증하는 데 사용되는 `access_token` 쿼리 매개 변수는 더 이상 사용되지 않으며 2026년 8월 31일 이후에 사용할 수 없습니다. 모든 신규 및 기존 통합은 [여기에 설명](https://experienceleague.adobe.com/ko/docs/marketo-developer/marketo/rest/authentication){target="_blank"}된 대로 &#39;Authorization&#39; 헤더를 사용하여 REST API 호출을 인증해야 합니다.
 
