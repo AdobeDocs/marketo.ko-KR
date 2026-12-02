@@ -26,10 +26,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
 workflow-type: tm+mt
-source-wordcount: '608'
-ht-degree: 10%
+source-wordcount: '604'
+ht-degree: 9%
 ---
 # 릴리스 노트: 2026년 11월 {#release-notes-nov-26}
 
@@ -59,9 +59,9 @@ Adobe Dynamic Chat에 대한 릴리스 정보는 [여기에서 확인](/help/mar
    <td> </td>
   </tr>
   <tr>
-   <td><strong>가시성 기술</strong>: Marketo Engage 환경의 활동을 이해하기 위해 일반 언어로 질문합니다(예: 개인의 분야를 변경한 사항, 캠페인이 수행되었거나 수행되지 않은 이유 등).</td>
+   <td><strong>표면 인사이트 스킬</strong>: Marketo Engage 데이터를 이해하기 위해 일반 언어로 질문합니다. 보고 및 분석을 탐색하고 자산 및 캠페인 사용을 조사하는 등의 작업을 수행할 수 있습니다.</td>
    <td>릴리스됨</td>
-   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">가시성</a></td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/surface-insights.md" target="_blank">Surface 인사이트</a></td>
   </tr>
   <tr>
    <td> </td>

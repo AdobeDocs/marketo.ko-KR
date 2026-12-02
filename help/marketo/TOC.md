@@ -4,7 +4,7 @@ user-guide-title: Marketo 안내서
 user-guide-description: Marketo 제품 설명서
 feature-set: Marketo Engage
 nudge: toc-retry
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
 workflow-type: tm+mt
 source-wordcount: '8954'
 ht-degree: 96%
@@ -492,14 +492,14 @@ ht-degree: 96%
     + 스킬 {#skills}
       + [제품 지식](product-docs/coworker-for-marketo/skills/product-knowledge.md)
       + [호출 가능 에이전트](product-docs/coworker-for-marketo/skills/callable-agents.md)
-      + {hide-from-toc}[표면 인사이트](product-docs/coworker-for-marketo/skills/surface-insights.md)
+      + [Surface 인사이트](product-docs/coworker-for-marketo/skills/surface-insights.md)
       + [프로그램 빌드](product-docs/coworker-for-marketo/skills/build-programs.md)
       + [플랜 캠페인](product-docs/coworker-for-marketo/skills/plan-campaigns.md)
       + {hide-from-toc}[프로그램 복제](product-docs/coworker-for-marketo/skills/clone-program.md)
       + [리드 조사](product-docs/coworker-for-marketo/skills/investigate-leads.md)
       + [리드 가져오기](product-docs/coworker-for-marketo/skills/import-leads.md)
       + [프로그램 유효성 검사](product-docs/coworker-for-marketo/skills/validate-programs.md)
-      + [가시성](product-docs/coworker-for-marketo/skills/observability.md)
+      + {hide-from-toc}[가시성](product-docs/coworker-for-marketo/skills/observability.md)
     + [Marketo Mcp](https://experienceleague.adobe.com/ko/docs/marketo-developer/marketo/mcp-server)
   + CX Enterprise Coworker 패널 {#coworker-panel}
     + {hide-from-toc}[개요](product-docs/coworker-panel/overview.md)

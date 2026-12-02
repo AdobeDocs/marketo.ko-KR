@@ -16,9 +16,9 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: a1d03d3aa38dbc3bac35338fefbd3368c2db5611
 workflow-type: tm+mt
-source-wordcount: '119'
+source-wordcount: '112'
 ht-degree: 4%
 ---
 # [!DNL Zoom]을(를) [!DNL LaunchPoint] 서비스로 추가 {#add-zoom-as-a-launchpoint-service}
@@ -35,33 +35,29 @@ Marketo에서 [!DNL Zoom] 등록 및 출석을 관리합니다.
 
 1. 내 Marketo에서 **[!UICONTROL Admin]**&#x200B;을(를) 클릭합니다.
 
-   ![](assets/add-zoom-as-a-launchpoint-service-1.png)
-
 1. **[!UICONTROL LaunchPoint]**&#x200B;를 클릭합니다.
 
-   ![](assets/add-zoom-as-a-launchpoint-service-2.png)
+   ![](assets/add-zoom-as-a-launchpoint-service-1.png)
 
 1. **[!UICONTROL New]**&#x200B;을(를) 선택한 다음 **[!UICONTROL New Service]**&#x200B;을(를) 선택합니다.
 
-   ![](assets/add-zoom-as-a-launchpoint-service-3.png)
+   ![](assets/add-zoom-as-a-launchpoint-service-2.png)
 
 1. **[!UICONTROL Display Name]** 입력. **[!UICONTROL Service]**&#x200B;에서 **[!UICONTROL Zoom]**&#x200B;을(를) 선택합니다.
 
-   ![](assets/add-zoom-as-a-launchpoint-service-4.png)
+   ![](assets/add-zoom-as-a-launchpoint-service-3.png)
 
 1. **[!UICONTROL Log Into Zoom]**&#x200B;를 클릭합니다.
 
-   ![](assets/add-zoom-as-a-launchpoint-service-5.png)
+   ![](assets/add-zoom-as-a-launchpoint-service-4.png)
 
 1. [!DNL Zoom] 로그인 창에서 [!DNL Zoom] 자격 증명을 입력하고 **[!UICONTROL Sign in]**&#x200B;을(를) 클릭합니다.
 
-   ![](assets/add-zoom-as-a-launchpoint-service-6.png)
-
 1. 창을 닫은 후 **[!UICONTROL Create]**&#x200B;을(를) 클릭합니다.
 
-   ![](assets/add-zoom-as-a-launchpoint-service-7.png)
+   ![](assets/add-zoom-as-a-launchpoint-service-5.png)
 
-[!DNL Zoom] 계정이 이제 Marketo과 동기화되어 [!UICONTROL LaunchPoint] 영역에서 찾을 수 있습니다.
+[!DNL Zoom] 계정이 이제 Marketo과 동기화되었습니다.
 
 >[!CAUTION]
 >
