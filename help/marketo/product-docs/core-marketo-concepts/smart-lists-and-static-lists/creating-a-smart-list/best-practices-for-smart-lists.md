@@ -25,10 +25,10 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '592'
-ht-degree: 2%
+source-wordcount: '589'
+ht-degree: 1%
 ---
 # 스마트 목록에 대한 모범 사례 {#best-practices-for-smart-lists}
 
@@ -40,7 +40,7 @@ ht-degree: 2%
 >
 >**모든 Marketo Engage 사용자가 다릅니다.** 데이터베이스가 클수록 더 많은 처리가 이루어집니다. 더 많은 활동을 저장할수록 활동을 검색하는 데 더 오래 걸립니다.
 >
->속도가 느려지는 경우 아래 팁을 시도해 보십시오. 문제가 지속되면 [Marketo 지원 센터](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}에 문의하십시오.
+>속도가 느려지는 경우 아래 팁을 시도해 보십시오. 문제가 지속되면 [Marketo 지원 센터](https://experienceleague.adobe.com/support/v2/){target="_blank"}에 문의하십시오.
 
 1. **내역 제한 -** 내역 필터(활동 필터라고도 함)는 리소스 집약적이고 시간이 많이 소요되는 작업에 속합니다. 이를 사용해야 하는 경우 날짜 범위를 가능한 짧게 제한하십시오. 이렇게 하면 검색 가능한 데이터 세트가 줄어듭니다. 또한 날짜 범위는 보존 기간을 대체하지 않습니다. 예: 쿼리하는 활동에 90일 보존 기간이 있고 &quot;지난 100일&quot;을 선택한 경우 지난 90일의 결과만 반환됩니다. 활동 보존 기간 [은(는) 여기에서 찾을 수 있습니다](https://nation.marketo.com/t5/knowledgebase/marketo-activities-data-retention-policy/ta-p/251480){target="_blank"}.
 1. **중첩된 스마트 목록 제한 -** 새 스마트 목록을 만들 때 사용되는 &quot;스마트 목록 구성원&quot; 필터의 양을 제한합니다. 이를 중첩 스마트 목록이라고 하며, 참조된 각 스마트 목록은 처리 시간을 늘립니다. 대신 정적 목록을 참조하거나 [세그멘테이션](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/create-a-segmentation.md){target="_blank"}을 활용하세요.
@@ -51,7 +51,7 @@ ht-degree: 2%
 1. **여러 값을 붙여 넣는 것이 좋습니다.** 다중 선택은 수십 개 또는 수백 개의 값을 붙여 넣도록 설계되었습니다. 그러나 너무 많이 넣으면 속도가 느려질 것이다.
 1. **제약 조건을 추가할 때 절약하십시오. -** 규칙과 관련 값의 작은 세부 정보입니다. 제한을 많이 추가할수록 처리 시간이 느려집니다.
 1. **캠페인을 단순화하세요.** 100개 이상의 독립 규칙을 처리하는 데 약간의 시간이 소요됩니다. 단순하게 유지하면 속도가 빨라지는 것을 알 수 있을 뿐만 아니라 쉽게 이해할 수 있습니다.
-1. **전자 메일 주소 필터를 사용할 때 도메인 이름 앞에 @ 기호를 포함합니다** **-** 이렇게 하면 더 빠른 쿼리를 사용할 수 있습니다. 예: _이메일에 &#39;somedomain.com&#39;_&#x200B;이 들어 있는 경우 대신 _이메일에 &#39;somedomain.com@somedomain3&rbrace;이 들어 있는 경우&#39;를 사용하십시오. &quot;포함&quot;이 있는 여러 이메일 주소를 사용하는 경우 모두 &quot;@&quot;으로 시작해야 합니다._
+1. **전자 메일 주소 필터를 사용할 때 도메인 이름 앞에 @ 기호를 포함합니다** **-** 이렇게 하면 더 빠른 쿼리를 사용할 수 있습니다. 예: _이메일에 &#39;somedomain.com&#39;_&#x200B;이 들어 있는 경우 대신 _이메일에 &#39;somedomain.com@somedomain3}이 들어 있는 경우&#39;를 사용하십시오. &quot;포함&quot;이 있는 여러 이메일 주소를 사용하는 경우 모두 &quot;@&quot;으로 시작해야 합니다._
 
 >[!TIP]
 >

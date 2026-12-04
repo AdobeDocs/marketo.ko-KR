@@ -10,11 +10,11 @@ product_v2:
 feature_v2:
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '67'
-ht-degree: 32%
+source-wordcount: '64'
+ht-degree: 34%
 ---
 # 내 계정이 잠겼습니다. 어떻게 잠금을 해제합니까? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-지금은 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support#)에 연락하는 것만으로 계정 잠금을 해제할 수 있습니다.
+지금은 [Marketo 지원](https://experienceleague.adobe.com/support/v2/#)에 연락하는 것만으로 계정 잠금을 해제할 수 있습니다.

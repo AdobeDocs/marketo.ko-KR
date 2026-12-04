@@ -15,10 +15,10 @@ topic_v2:
     internal-label: Data quality
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '227'
-ht-degree: 5%
+source-wordcount: '224'
+ht-degree: 2%
 ---
 # 모델 및 인사이트 {#models-and-insights}
 
@@ -34,7 +34,7 @@ Marketo Engage의 **[!UICONTROL Admin]** 영역에서 **[!UICONTROL Predictive A
 
 ![이미지 하나](assets/models-and-insights-1.png)
 
-* **교육 상태**: 모델이 적극적으로 교육하고 있는지 여부를 나타냅니다(예측 개선). 2주마다 자동으로 교육이 실시됩니다. _처리 중_&#x200B;인 모든 모델은 완료하는 데 최대 24시간이 걸릴 수 있습니다. _실패_ 모델의 경우 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}에 문의하십시오.
+* **교육 상태**: 모델이 적극적으로 교육하고 있는지 여부를 나타냅니다(예측 개선). 2주마다 자동으로 교육이 실시됩니다. _처리 중_&#x200B;인 모든 모델은 완료하는 데 최대 24시간이 걸릴 수 있습니다. _실패_ 모델의 경우 [Marketo 지원](https://experienceleague.adobe.com/support/v2/){target="_blank"}에 문의하십시오.
 * **채점 상태**: 모델이 프로그램 구성원에 대한 예측(가능성 백분율)을 적극적으로 계산하는지 여부를 나타냅니다.
 * **성능**: 데이터 완전성 및 데이터 품질에 따라 모델 상태를 분류합니다(아래 참조).
 * **데이터 완전성**: 현재/완료된 데이터 특성의 비율입니다.

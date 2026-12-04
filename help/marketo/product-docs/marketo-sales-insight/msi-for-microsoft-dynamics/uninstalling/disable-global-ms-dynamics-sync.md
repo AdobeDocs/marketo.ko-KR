@@ -14,10 +14,10 @@ feature_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '62'
-ht-degree: 20%
+source-wordcount: '59'
+ht-degree: 10%
 ---
 # 전역 [!DNL MS Dynamics] 동기화 사용 안 함 {#disable-global-ms-dynamics-sync}
 
@@ -37,4 +37,4 @@ ht-degree: 20%
 
    >[!NOTE]
    >
-   >인스턴스에 [!UICONTROL Disable Sync] 단추가 표시되지 않으면 [Marketo 지원 센터](https://nation.marketo.com/t5/Support/ct-p/Support)에 문의하십시오.
+   >인스턴스에 [!UICONTROL Disable Sync] 단추가 표시되지 않으면 [Marketo 지원 센터](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.

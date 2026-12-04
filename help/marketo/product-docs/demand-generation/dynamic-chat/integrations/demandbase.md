@@ -13,13 +13,11 @@ feature_v2:
 subfeature_v2:
   - id: c942e9f6-ed06-481a-abdd-1195363d1452
     internal-label: Dynamic Chat
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 221
-ht-degree: 13%
-
+source-wordcount: '218'
+ht-degree: 10%
 ---
-
 # Demandbase {#demandbase}
 
 Demandbase 사용자는 Dynamic Chat에서 Demandbase 사용자 속성을 사용하여 대화 타기팅, 조건부 브랜딩 및 사용자 정의 라우팅을 수행할 수 있습니다.
@@ -44,7 +42,7 @@ Demandbase 사용자는 Dynamic Chat에서 Demandbase 사용자 속성을 사용
 
 1. _복사_ 아이콘을 사용하여 페이지 하단에 있는 API 토큰 문자열을 복사합니다.
 
-1. [Marketo 지원](https://nation.marketo.com/t5/support/ct-p/Support)을 사용하여 티켓을 제출하고 API 토큰 문자열을 제공하여 Demandbase 통합을 활성화하십시오.
+1. [Marketo 지원](https://experienceleague.adobe.com/support/v2/)을 사용하여 티켓을 제출하고 API 토큰 문자열을 제공하여 Demandbase 통합을 활성화하십시오.
 
 >[!NOTE]
 >

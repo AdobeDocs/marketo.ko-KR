@@ -18,10 +18,10 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '156'
-ht-degree: 8%
+source-wordcount: '153'
+ht-degree: 4%
 ---
 # [!UICONTROL Account Settings]에 하위 도메인 추가 {#add-subdomains-in-account-settings}
 
@@ -49,4 +49,4 @@ ht-degree: 8%
 
    >[!NOTE]
    >
-   >계정에 _기본_ 도메인을 추가하려면 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support)에 문의하십시오.
+   >계정에 _기본_ 도메인을 추가하려면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.

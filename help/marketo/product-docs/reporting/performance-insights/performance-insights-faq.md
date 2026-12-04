@@ -23,13 +23,11 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 1388
-ht-degree: 1%
-
+source-wordcount: '1385'
+ht-degree: 0%
 ---
-
 # [!UICONTROL Performance Insights] FAQ {#performance-insights-faq}
 
 ## [!UICONTROL Engagement] 탭의 &quot;성공&quot;에 대한 정의는 무엇입니까? {#what-is-the-definition-of-success-in-the-engagement-tab}
@@ -101,7 +99,7 @@ MPI는 모든 기회가 분석에 포함되어 있는지 여부를 계산합니�
 
 ## 매출 보고를 위해 표준 Salesforce Opportunity Amount 필드 대신 사용자 정의 Salesforce Opportunity 필드를 사용하려고 합니다. MPI에서 그렇게 할 수 있습니까? {#i-want-to-use-a-custom-salesforce-opportunity-field-for-revenue-reporting-instead-of-the-standard-salesforce-opportunity-amount-field-will-mpi-allow-me-to-do-that}
 
-예. [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support)에서는 필드 유형이 통화인 경우 Marketo의 영업 기회 금액 필드를 사용자 지정 Salesforce 영업 기회 필드에 다시 매핑할 수 있습니다. MPI는 Marketo Opportunity Amount 필드를 가리키므로 MPI는 다시 매핑된 사용자 지정 Salesforce 필드의 데이터를 사용할 수 있습니다.
+예. [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에서는 필드 유형이 통화인 경우 Marketo의 영업 기회 금액 필드를 사용자 지정 Salesforce 영업 기회 필드에 다시 매핑할 수 있습니다. MPI는 Marketo Opportunity Amount 필드를 가리키므로 MPI는 다시 매핑된 사용자 지정 Salesforce 필드의 데이터를 사용할 수 있습니다.
 
 >[!NOTE]
 >

@@ -14,10 +14,10 @@ feature_v2:
     internal-label: Database
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '627'
-ht-degree: 4%
+source-wordcount: '624'
+ht-degree: 3%
 ---
 # Sales Insight Actions 관리자 설정 안내서 {#sales-insight-actions-admin-setup-guide}
 
@@ -27,7 +27,7 @@ ht-degree: 4%
 
 >[!PREREQUISITES]
 >
->* Adobe 계정 팀(계정 관리자)에 MSI 작업이 Marketo Engage 계정에 대해 활성화되었는지 확인합니다(계정 관리자가 없는 경우 [Marketo 지원 센터](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}에 문의).
+>* Adobe 계정 팀(계정 관리자)에 MSI 작업이 Marketo Engage 계정에 대해 활성화되었는지 확인합니다(계정 관리자가 없는 경우 [Marketo 지원 센터](https://experienceleague.adobe.com/support/v2/){target="_blank"}에 문의).
 >* Marketo/Salesforce 동기화를 설정해야 합니다.
 
 <table>

@@ -18,10 +18,10 @@ subfeature_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 115ae737bd08722278cb207b24827e109bb259bf
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '663'
-ht-degree: 3%
+source-wordcount: '660'
+ht-degree: 1%
 ---
 # OAuth 2.0을 사용하여 로그인 {#log-in-using-oauth-2-0}
 
@@ -85,7 +85,7 @@ Salesforce은 OAuth 프로토콜을 사용하여 애플리케이션 사용자가
 >* Marketo 동기화 사용자는 Salesforce에서 만들어야 합니다.
 >* 팝업 차단기가 비활성화되었습니다.
 >* 연결된 앱이 만들어지고 [!UICONTROL Consumer Key] 및 [!UICONTROL Consumer Secret]을(를) 사용할 수 있습니다.
->* 다음 기능을 활성화하려면 [Marketo 지원 센터](https://experienceleague.adobe.com/ko/support)에 문의하십시오. SFDC 동기화에 OAuth를 사용하도록 설정하고, 새로 고침 토큰 흐름에 대해 암호가 필요하며, PKCE(Proof Key for Code Exchange).
+>* 다음 기능을 활성화하려면 [Marketo 지원 센터](https://experienceleague.adobe.com/en/support)에 문의하십시오. SFDC 동기화에 OAuth를 사용하도록 설정하고, 새로 고침 토큰 흐름에 대해 암호가 필요하며, PKCE(Proof Key for Code Exchange).
 
 >[!CAUTION]
 >
@@ -105,7 +105,7 @@ Salesforce은 OAuth 프로토콜을 사용하여 애플리케이션 사용자가
 
    >[!CAUTION]
    >
-   >사용자 이름/암호/토큰 필드에 &quot;Salesforce으로 로그인&quot; 단추가 표시되지 않는 경우 Marketo 구독이 기본 인증을 사용할 수 있습니다. [기본 인증을 사용하여 Marketo 설정](/help/marketo/product-docs/crm-sync/salesforce-sync/setup/enterprise-unlimited-edition/step-3-of-3-connect-marketo-and-salesforce-enterprise-unlimited.md){target="_blank"}을 참조하세요. 자격 증명 집합을 사용하여 동기화가 시작되면 Salesforce 자격 증명 또는 구독을 전환할 수 없습니다. Salesforce 인증에 Oauth 2.0을 설정하려면 [Marketo 지원 센터](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}에 문의하십시오.
+   >사용자 이름/암호/토큰 필드에 &quot;Salesforce으로 로그인&quot; 단추가 표시되지 않는 경우 Marketo 구독이 기본 인증을 사용할 수 있습니다. [기본 인증을 사용하여 Marketo 설정](/help/marketo/product-docs/crm-sync/salesforce-sync/setup/enterprise-unlimited-edition/step-3-of-3-connect-marketo-and-salesforce-enterprise-unlimited.md){target="_blank"}을 참조하세요. 자격 증명 집합을 사용하여 동기화가 시작되면 Salesforce 자격 증명 또는 구독을 전환할 수 없습니다. Salesforce 인증에 Oauth 2.0을 설정하려면 [Marketo 지원 센터](https://experienceleague.adobe.com/support/v2/){target="_blank"}에 문의하십시오.
 
 1. Salesforce 로그인 페이지가 표시되는 팝업이 나타납니다. &quot;Marketo 동기화 사용자&quot; 자격 증명에 키를 누른 다음 로그인합니다.
 

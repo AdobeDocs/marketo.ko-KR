@@ -33,10 +33,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '546'
-ht-degree: 75%
+source-wordcount: '540'
+ht-degree: 74%
 ---
 # 작업 영역 및 개인 파티션 이해 {#understanding-workspaces-and-person-partitions}
 
@@ -44,7 +44,7 @@ ht-degree: 75%
 
 >[!CAUTION]
 >
->작업 영역은 설정하기 복잡할 수 있습니다. [Marketo 지원 센터](https://nation.marketo.com/t5/Support/ct-p/Support)에 문의하여 올바른 지원인지 확인하십시오.
+>작업 영역은 설정하기 복잡할 수 있습니다. [Marketo 지원 센터](https://experienceleague.adobe.com/support/v2/)에 문의하여 올바른 지원인지 확인하십시오.
 
 작업 영역은 프로그램, 랜딩 페이지, 이메일 등과 같은 마케팅 에셋을 보유한 Marketo의 개별 영역입니다. 작업 영역은 여러 사람이 사용할 수 있습니다. 각 사용자는 하나 이상의 작업 영역에 액세스할 수 있습니다.
 
@@ -136,7 +136,7 @@ ht-degree: 75%
 
 ## 개인 파티션 {#person-partitions}
 
-사용자 파티션은 별도의 데이터베이스처럼 작동합니다. 각 파티션에는 다른 파티션과 중복 제거되거나 섞이지 않는 고유한 사용자가 있습니다. 비즈니스 사용 사례에 동일한 전자 메일 주소를 가진 중복 레코드가 필요한 경우 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support)에 문의하십시오.
+사용자 파티션은 별도의 데이터베이스처럼 작동합니다. 각 파티션에는 다른 파티션과 중복 제거되거나 섞이지 않는 고유한 사용자가 있습니다. 비즈니스 사용 사례에 동일한 전자 메일 주소를 가진 중복 레코드가 필요한 경우 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.
 
 다음 구성에서는 [작업 영역](create-a-new-workspace.md)에 개인 파티션을 할당할 수 있습니다.
 

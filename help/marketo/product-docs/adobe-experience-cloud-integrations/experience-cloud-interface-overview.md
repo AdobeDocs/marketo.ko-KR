@@ -1,5 +1,5 @@
 ---
-description: 단일 인스턴스에서 Marketo Engage을 제공하는 Adobe Experience Cloud 인터페이스 및 통합 셸에 대해 알아봅니다. 이 링크를 사용하여 로그인하고 Adobe 제품 간에 전환하며 도움말 및 알림에 액세스합니다.
+description: Adobe Experience Cloud 인터페이스 및 단일 인스턴스에서 Marketo Engage을 제공하는 통합 셸에 대해 알아봅니다. 이 링크를 사용하여 로그인하고 Adobe 제품 간에 전환하며 도움말 및 알림에 액세스합니다.
 title: Adobe Experience Cloud 인터페이스 개요
 exl-id: 7aaf6926-c921-4182-a8ef-d594643a5c1c
 feature: Integrations
@@ -17,13 +17,11 @@ feature_v2:
 subfeature_v2:
   - id: d1956f52-ecfd-4e01-8941-47af238acb0d
     internal-label: Help center
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 312
-ht-degree: 55%
-
+source-wordcount: '309'
+ht-degree: 53%
 ---
-
 # Adobe Experience Cloud 인터페이스 개요 {#adobe-experience-cloud-interface-overview}
 
 Adobe Experience Cloud 인터페이스는 Adobe Experience Cloud 애플리케이션 및 서비스의 “셸” 모양과 느낌을 일치시킵니다. 하지만, 그것은 새로운 디자인 그 이상입니다. 단일 인스턴스에서 사용자 경험을 제공하는 단일 페이지 애플리케이션입니다.
@@ -72,11 +70,11 @@ _are_&#x200B;이(가) 이미 Adobe Experience Cloud 제품에 로그인한 경�
 
 **Experience Cloud 인터페이스를 통해 [!DNL Marketo Engage]에 로그인할 수 없습니다. 문제가 무엇입니까?**
 
-Adobe Experience Cloud에 로그인할 수 있지만 “페이지 로드 실패” 오류가 표시되는 경우 [!DNL Marketo Engage]측에 문제가 있을 수 있습니다. 도움이 필요하면 [Marketo 지원](https://nation.marketo.com/t5/support/ct-p/Support)에 문의하십시오.
+Adobe Experience Cloud에 로그인할 수 있지만 “페이지 로드 실패” 오류가 표시되는 경우 [!DNL Marketo Engage]측에 문제가 있을 수 있습니다. 도움이 필요하면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.
 
 **사용자 기록, 글로벌 검색, Marketo 알림, 작업 트레이는 어디로 이동했습니까?**
 
-이러한 기능은 Experience Cloud 인터페이스의 상단 탐색 영역에서 왼쪽의 새로운 막대로 이동되었습니다.
+이러한 기능은 Experience Cloud 인터페이스의 상단 탐색 영역에서 왼쪽의 새 막대로 이동되었습니다.
 
 ![](assets/unified-shell-overview-6.png)
 

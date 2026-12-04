@@ -21,10 +21,10 @@ feature_v2:
 subfeature_v2:
   - id: ffdd6159-0e10-4a57-8021-94e93bab8183
     internal-label: Event programs
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 87%
+source-wordcount: '552'
+ht-degree: 86%
 ---
 # 대화형 웨비나 개요 {#interactive-webinars-overview}
 
@@ -32,7 +32,7 @@ ht-degree: 87%
 
 >[!IMPORTANT]
 >
->Adobe Connect에서 제공하는 대화형 웨비나는 Adobe Connect에 기본적으로 통합되어 있는 기능입니다. 대화형 웨비나 사용에는 추가 약관이 적용됩니다. 계약을 검토하거나 [Adobe에 문의](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}하여 추가 사용 약관에 대해 알아보십시오.
+>Adobe Connect에서 제공하는 대화형 웨비나는 Adobe Connect에 기본적으로 통합되어 있는 기능입니다. 대화형 웨비나 사용에는 추가 약관이 적용됩니다. 계약을 검토하거나 [Adobe에 문의](https://experienceleague.adobe.com/support/v2/){target="_blank"}하여 추가 사용 약관에 대해 알아보십시오.
 
 ## 대화형 웨비나란 무엇입니까? {#what-is-interactive-webinars}
 

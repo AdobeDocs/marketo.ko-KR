@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '199'
-ht-degree: 9%
+source-wordcount: '196'
+ht-degree: 6%
 ---
 # 사용자 정의 오브젝트 변경 사항 트리거 {#trigger-off-custom-object-changes}
 
@@ -36,7 +36,7 @@ ht-degree: 9%
 >
 >* 트리거로, 필터가 아님
 >
->사용자 지정 개체 변경 트리거를 사용하려면 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support)에 문의하십시오.
+>사용자 지정 개체 변경 트리거를 사용하려면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.
 
 스마트 캠페인의 스마트 목록에서 사용자 지정 개체가 개인 또는 회사에 추가될 때 흐름 작업을 트리거할 수 있습니다. 사용자 지정 개체의 _변경_&#x200B;을 트리거로 사용하는 스마트 목록을 만들 수도 있습니다. 예를 들어 과정 이름이 업데이트되면 이메일을 보내는 데 사용합니다.
 

@@ -21,13 +21,11 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 306
-ht-degree: 3%
-
+source-wordcount: '303'
+ht-degree: 1%
 ---
-
 # Marketo Sandbox {#marketo-sandbox}
 
 Marketo Engage 샌드박스는 프로덕션 환경에서 구현하기 전에 테스트 목적으로 사용되는 추가 인스턴스입니다.
@@ -51,7 +49,7 @@ Marketo 샌드박스가 프로덕션 인스턴스에 이미 동기화된 경우 
 
 ## 인스턴스 복사 {#instance-copy}
 
-샌드박스를 채울 일회성 인스턴스 사본을 요청하는 지원 사례를 제출할 수 있습니다. 그러나 인스턴스 복사는 _모든 항목_&#x200B;을 가져오지 않습니다. 자세한 내용은 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support)에 문의하십시오.
+샌드박스를 채울 일회성 인스턴스 사본을 요청하는 지원 사례를 제출할 수 있습니다. 그러나 인스턴스 복사는 _모든 항목_&#x200B;을 가져오지 않습니다. 자세한 내용은 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.
 
 >[!NOTE]
 >
