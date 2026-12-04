@@ -13,10 +13,10 @@ feature_v2:
 subfeature_v2:
   - id: d5c7388a-594e-4d15-9b39-98d6ce479e8b
     internal-label: Microsoft Dynamics
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '290'
-ht-degree: 5%
+source-wordcount: '287'
+ht-degree: 2%
 ---
 # 1단계/4단계: 리소스 소유자 암호 제어 연결을 사용하여 Marketo 솔루션 설치 {#step-1-of-4-install-the-marketo-solution-ropc}
 
@@ -25,7 +25,7 @@ ht-degree: 5%
 >[!CAUTION]
 >
 >* 초기 동기화가 완료되기 전에 사용자 지정 엔티티 동기화를 활성화하지 마십시오. 초기 동기화가 완료되면 이메일로 알림을 받게 됩니다.
->* [!DNL Dynamics] 동기화에 MFA(Multi-Factor Authentication)를 사용하도록 설정한 경우 [!DNL Dynamics]이(가) Marketo과 올바르게 동기화되도록 비활성화해야 합니다. 자세한 내용은 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support)에 문의하십시오.
+>* [!DNL Dynamics] 동기화에 MFA(Multi-Factor Authentication)를 사용하도록 설정한 경우 [!DNL Dynamics]이(가) Marketo과 올바르게 동기화되도록 비활성화해야 합니다. 자세한 내용은 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.
 
 >[!NOTE]
 >

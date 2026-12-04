@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '97'
-ht-degree: 18%
+source-wordcount: '94'
+ht-degree: 11%
 ---
 # Gmail에서 예기치 않은 오류 발생 {#unexpected-error-in-gmail}
 
@@ -26,4 +26,4 @@ ht-degree: 18%
 
 1. 연결을 끊은 후 **[!UICONTROL Connect to Google]**&#x200B;을(를) 클릭합니다.
 
-   다시 연결되면 Gmail로 돌아가서 페이지를 새로 고친 후 이메일을 다시 보내십시오. 그래도 작동하지 않으면 [티켓을 제출](https://nation.marketo.com/t5/Support/ct-p/Support)하여 지원 팀에 문의하세요.
+   다시 연결되면 Gmail로 돌아가서 페이지를 새로 고친 후 이메일을 다시 보내십시오. 그래도 작동하지 않으면 [티켓을 제출](https://experienceleague.adobe.com/support/v2/?lang=ko)하여 지원 팀에 문의하세요.

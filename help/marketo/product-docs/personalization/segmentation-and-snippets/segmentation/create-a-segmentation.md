@@ -27,13 +27,11 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 238
-ht-degree: 5%
-
+source-wordcount: '235'
+ht-degree: 2%
 ---
-
 # 세분화 만들기 {#create-a-segmentation}
 
 세그먼테이션을 사용하면 보고 및 다이내믹 콘텐츠를 위해 사용자를 개별 프로필로 그룹화할 수 있습니다. 만드는 방법은 다음과 같습니다.
@@ -66,7 +64,7 @@ ht-degree: 5%
    >
    >세그먼테이션에서 만들 수 있는 총 세그먼트 수는 사용된 필터의 수와 유형 및 세그먼트의 로직이 얼마나 복잡한지에 따라 다릅니다. 표준 필드를 사용하여 최대 100개의 세그먼트를 만들 수 있지만 다른 유형의 필터를 사용하면 복잡성이 증가하여 세그먼테이션이 승인되지 않을 수 있습니다. 일부 예는 사용자 정의 필드, 목록 멤버, 리드 소유자 필드 및 수익 단계입니다.
    >
-   >승인 중에 오류 메시지가 표시되고 세분화의 복잡성을 줄이는 데 도움이 필요한 경우 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support)에 문의하십시오.
+   >승인 중에 오류 메시지가 표시되고 세분화의 복잡성을 줄이는 데 도움이 필요한 경우 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.
 
 1. 세그먼트를 드래그 앤 드롭하여 순서를 변경합니다. 완료되면 **[!UICONTROL Create]**&#x200B;을(를) 클릭합니다.
 

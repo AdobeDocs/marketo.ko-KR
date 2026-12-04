@@ -17,16 +17,16 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '262'
-ht-degree: 5%
+source-wordcount: '259'
+ht-degree: 2%
 ---
 # [!DNL Microsoft Dynamics] 동기화 유효성 검사 {#validate-microsoft-dynamics-sync}
 
 >[!CAUTION]
 >
->[!DNL Dynamics] 동기화에 MFA(Multi-Factor Authentication)를 사용하도록 설정한 경우 [!DNL Dynamics]이(가) Marketo과 올바르게 동기화되도록 비활성화해야 합니다. 자세한 내용은 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support)에 문의하십시오.
+>[!DNL Dynamics] 동기화에 MFA(Multi-Factor Authentication)를 사용하도록 설정한 경우 [!DNL Dynamics]이(가) Marketo과 올바르게 동기화되도록 비활성화해야 합니다. 자세한 내용은 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.
 
 ## Marketo에서 동기화 유효성 검사 실행 {#run-validate-sync-in-marketo}
 

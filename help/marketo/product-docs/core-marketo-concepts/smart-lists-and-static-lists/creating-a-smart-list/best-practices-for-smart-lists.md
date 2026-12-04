@@ -25,10 +25,10 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '592'
-ht-degree: 2%
+source-wordcount: '589'
+ht-degree: 1%
 ---
 # 스마트 목록에 대한 모범 사례 {#best-practices-for-smart-lists}
 
@@ -40,7 +40,7 @@ ht-degree: 2%
 >
 >**모든 Marketo Engage 사용자가 다릅니다.** 데이터베이스가 클수록 더 많은 처리가 이루어집니다. 더 많은 활동을 저장할수록 활동을 검색하는 데 더 오래 걸립니다.
 >
->속도가 느려지는 경우 아래 팁을 시도해 보십시오. 문제가 지속되면 [Marketo 지원 센터](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}에 문의하십시오.
+>속도가 느려지는 경우 아래 팁을 시도해 보십시오. 문제가 지속되면 [Marketo 지원 센터](https://experienceleague.adobe.com/support/v2/?lang=ko){target="_blank"}에 문의하십시오.
 
 1. **내역 제한 -** 내역 필터(활동 필터라고도 함)는 리소스 집약적이고 시간이 많이 소요되는 작업에 속합니다. 이를 사용해야 하는 경우 날짜 범위를 가능한 짧게 제한하십시오. 이렇게 하면 검색 가능한 데이터 세트가 줄어듭니다. 또한 날짜 범위는 보존 기간을 대체하지 않습니다. 예: 쿼리하는 활동에 90일 보존 기간이 있고 &quot;지난 100일&quot;을 선택한 경우 지난 90일의 결과만 반환됩니다. 활동 보존 기간 [은(는) 여기에서 찾을 수 있습니다](https://nation.marketo.com/t5/knowledgebase/marketo-activities-data-retention-policy/ta-p/251480){target="_blank"}.
 1. **중첩된 스마트 목록 제한 -** 새 스마트 목록을 만들 때 사용되는 &quot;스마트 목록 구성원&quot; 필터의 양을 제한합니다. 이를 중첩 스마트 목록이라고 하며, 참조된 각 스마트 목록은 처리 시간을 늘립니다. 대신 정적 목록을 참조하거나 [세그멘테이션](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/create-a-segmentation.md){target="_blank"}을 활용하세요.

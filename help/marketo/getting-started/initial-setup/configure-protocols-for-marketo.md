@@ -37,10 +37,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '2192'
-ht-degree: 83%
+source-wordcount: '2186'
+ht-degree: 82%
 ---
 # Marketo Engage에 대한 프로토콜 구성{#configure-protocols-for-marketo-engage}
 
@@ -85,7 +85,7 @@ CNAME `[YourEmailCNAME].[YourDomain].com`의 `[MktoTrackingLink]`
 
 이 프로세스를 완료한 후 마케팅 팀에 알리십시오.
 
-`4` **SSL 인증서 프로비전을 시작하려면 [Adobe 지원 센터](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}에 문의하십시오.**
+`4` **SSL 인증서 프로비전을 시작하려면 [Adobe 지원 센터](https://experienceleague.adobe.com/support/v2/?lang=ko){target="_blank"}에 문의하십시오.**
 
 이 프로세스를 완료하는 데 영업일 기준 최대 3일이 소요될 수 있습니다.
 
@@ -295,7 +295,7 @@ DMARC 정렬에는 DKIM 정렬과 SPF 정렬의 두 가지 유형이 있습니�
 
   * 브랜드 반환 경로 도메인에 대해 DMARC를 구성합니다.
 
-* 전용 IP를 통해 Marketo Engage에서 메일을 보내고 브랜드 반환 경로를 아직 구현하지 않았거나 반환 경로가 있는지 확실하지 않은 경우 [Adobe 지원](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}을 통해 티켓을 여십시오.
+* 전용 IP를 통해 Marketo Engage에서 메일을 보내고 브랜드 반환 경로를 아직 구현하지 않았거나 반환 경로가 있는지 확실하지 않은 경우 [Adobe 지원](https://experienceleague.adobe.com/support/v2/?lang=ko){target="_blank"}을 통해 티켓을 여십시오.
 
 * 공유 IP 풀을 통해 Marketo Engage에서 메일을 보내는 경우 [여기에서 적용](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html){target="_blank"}하여 신뢰할 수 있는 IP에 대한 자격이 있는지 확인할 수 있습니다. 브랜드 반환 경로는 Marketo Engage의 신뢰할 수 있는 IP에서 전송하는 사용자에게 무료로 제공됩니다. 이 프로그램에 승인되면 브랜드 반환 경로를 설정하려면 Adobe 지원 센터에 문의하십시오.
 

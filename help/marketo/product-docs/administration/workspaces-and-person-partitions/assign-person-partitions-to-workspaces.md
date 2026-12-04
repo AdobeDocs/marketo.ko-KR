@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '134'
-ht-degree: 16%
+source-wordcount: '131'
+ht-degree: 11%
 ---
 # 작업 영역에 개인 파티션 할당 {#assign-person-partitions-to-workspaces}
 
@@ -35,7 +35,7 @@ ht-degree: 16%
 
 >[!CAUTION]
 >
->작업 영역과 개인 파티션은 복잡할 수 있습니다. 설정하는 데 도움이 필요하면 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}에 문의하십시오.
+>작업 영역과 개인 파티션은 복잡할 수 있습니다. 설정하는 데 도움이 필요하면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko){target="_blank"}에 문의하십시오.
 
 1. 내 Marketo에서 **[!UICONTROL Admin]**&#x200B;을(를) 클릭합니다.
 

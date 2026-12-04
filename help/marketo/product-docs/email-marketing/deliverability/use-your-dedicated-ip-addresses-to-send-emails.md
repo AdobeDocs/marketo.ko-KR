@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '452'
-ht-degree: 7%
+source-wordcount: '449'
+ht-degree: 5%
 ---
 # 전용 IP 주소를 사용하여 이메일 보내기 {#use-your-dedicated-ip-addresses-to-send-emails}
 
@@ -55,4 +55,4 @@ ht-degree: 7%
 
 >[!CAUTION]
 >
->바운스 수가 많거나 다른 문제가 있으면 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support)에 문의하세요. 깔끔한 데이터베이스를 유지하고 프로그램에 대한 참여도를 높이는 방법에 대한 집중 지원을 위해 Marketo의 이메일 전달성 컨설턴트는 맞춤형 서비스 패키지에 참여할 수 있습니다.
+>바운스 수가 많거나 다른 문제가 있으면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하세요. 깔끔한 데이터베이스를 유지하고 프로그램에 대한 참여도를 높이는 방법에 대한 집중 지원을 위해 Marketo의 이메일 전달성 컨설턴트는 맞춤형 서비스 패키지에 참여할 수 있습니다.

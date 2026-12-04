@@ -6,13 +6,11 @@ TQID: https://experienceleague.adobe.com/ZHly-bUFbbQwoOD-rheE4vfLCihBCplRjT0SNib
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 693
-ht-degree: 3%
-
+source-wordcount: '690'
+ht-degree: 2%
 ---
-
 # Sales Insight Actions 샌드박스 설정 {#set-up-a-sales-insight-actions-sandbox}
 
 >[!NOTE]
@@ -77,7 +75,7 @@ Salesforce 프로덕션 계정으로 작업 인스턴스를 활성화해야 합�
 
 ## 작업 인스턴스가 Salesforce 샌드박스와 호환되도록 변환되도록 요청 {#request-your-actions-instance-be-converted}
 
-1. 새 Sales Insight 작업 인스턴스가 Salesforce 샌드박스와 호환되도록 구성되도록 요청하려면 [Marketo Engage 지원](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}에 문의하십시오.
+1. 새 Sales Insight 작업 인스턴스가 Salesforce 샌드박스와 호환되도록 구성되도록 요청하려면 [Marketo Engage 지원](https://experienceleague.adobe.com/support/v2/?lang=ko){target="_blank"}에 문의하십시오.
 
 1. toutapp.com/login 페이지의 &quot;Salesforce으로 로그인&quot; 단추를 사용하여 로그인하여 모든 것이 올바르게 구성되어 있는지 테스트합니다.
 

@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1890727c45729d801a123686fc3ffc102b76048e
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '558'
-ht-degree: 4%
+source-wordcount: '555'
+ht-degree: 2%
 ---
 # 프로그램 가져오기 {#import-a-program}
 
@@ -63,7 +63,7 @@ ht-degree: 4%
    >
    >* 프로그램 가져오기는 프로그램 가져오기 권한이 활성화된 역할이 있는 사용자만 사용할 수 있습니다. [사용자 역할 및 권한 관리](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}에 대해 자세히 알아보세요.
    >
-   >* 샌드박스 계정을 실시간 구독에 연결하려면 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}에 문의하세요.
+   >* 샌드박스 계정을 실시간 구독에 연결하려면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko){target="_blank"}에 문의하세요.
 
 1. 가져올 Marketo **[!UICONTROL Subscription]** 및 프로그램을 선택하십시오. **[!UICONTROL Next]**&#x200B;를 클릭합니다.
 

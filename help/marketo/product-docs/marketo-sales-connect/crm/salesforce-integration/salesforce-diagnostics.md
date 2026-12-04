@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1369'
+source-wordcount: '1366'
 ht-degree: 0%
 ---
 # [!DNL Salesforce] 진단 {#salesforce-diagnostics}
@@ -65,7 +65,7 @@ ht-degree: 0%
 **범주:** 기타
 **메시지:**&#x200B;에서 전환된 잠재 고객을 참조할 수 없습니다.
 **진행 상황:** 연락처 및 잠재 고객에 대한 가장 최근 활동 로깅 중에 전환된 잠재 고객에 로그인하려고 합니다. 투구용으로도 이런 게 몇 개 보였어요.
-**문제 해결 단계:** 이와 관련된 인스턴스를 [지원 팀](https://nation.marketo.com/t5/Support/ct-p/Support)에 보고하십시오.
+**문제 해결 단계:** 이와 관련된 인스턴스를 [지원 팀](https://experienceleague.adobe.com/support/v2/?lang=ko)에 보고하십시오.
 
 <br> 
 

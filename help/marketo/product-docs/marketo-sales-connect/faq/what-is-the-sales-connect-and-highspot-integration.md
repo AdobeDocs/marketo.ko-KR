@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '191'
+source-wordcount: '188'
 ht-degree: 5%
 ---
 # [!DNL Sales Connect] 및 [!DNL Highspot] 통합이란 무엇입니까? {#what-is-the-sales-connect-and-highspot-integration}
@@ -36,7 +36,7 @@ ht-degree: 5%
 
 ## [!DNL Sales Connect] 및 [!DNL Highspot] 통합 사용 {#enabling-the-sales-connect-and-highspot-integration}
 
-팀에 대해 [!DNL Highspot] 통합을 사용하려면 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support#)에 문의하십시오.
+팀에 대해 [!DNL Highspot] 통합을 사용하려면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko#)에 문의하십시오.
 
 ## 통합 사용 방법 {#how-to-use-the-integration}
 

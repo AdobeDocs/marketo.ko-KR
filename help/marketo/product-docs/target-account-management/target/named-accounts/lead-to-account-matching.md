@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '496'
-ht-degree: 5%
+source-wordcount: '490'
+ht-degree: 2%
 ---
 # 리드-계정 일치 {#lead-to-account-matching}
 
@@ -58,11 +58,11 @@ Marketo 리드-계정 일치는 Marketo [!UICONTROL Target Account Management]�
 
 >[!NOTE]
 >
->Salesforce의 LeanData를 사용하여 리드-계정 일치를 수행하는 경우 Marketo에는 이러한 일치를 Marketo 인스턴스에 동기화하는 통합이 있습니다. 해당 기능을 활성화하려면 [Marketo 지원 센터](https://nation.marketo.com/t5/Support/ct-p/Support)에 문의하십시오. 아래에서 LeanData를 설정하는 방법에 대해 알아보십시오.
+>Salesforce의 LeanData를 사용하여 리드-계정 일치를 수행하는 경우 Marketo에는 이러한 일치를 Marketo 인스턴스에 동기화하는 통합이 있습니다. 해당 기능을 활성화하려면 [Marketo 지원 센터](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오. 아래에서 LeanData를 설정하는 방법에 대해 알아보십시오.
 
 ## 리드 대 계정 일치에 LeanData 사용 {#using-leandata-for-lead-to-account-matching}
 
-[Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support)에서 계정에 대해 LeanData를 활성화한 후 아래 단계에 따라 설정하십시오.
+[Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에서 계정에 대해 LeanData를 활성화한 후 아래 단계에 따라 설정하십시오.
 
 1. Salesforce에서 왼쪽 탐색 메뉴에서 **[!UICONTROL Setup Home]**&#x200B;을(를) 클릭합니다.
 

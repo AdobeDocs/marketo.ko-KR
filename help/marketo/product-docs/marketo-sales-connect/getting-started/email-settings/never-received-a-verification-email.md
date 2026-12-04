@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '63'
-ht-degree: 26%
+source-wordcount: '60'
+ht-degree: 16%
 ---
 # 확인 이메일을 받지 못함 {#never-received-a-verification-email}
 
@@ -22,4 +22,4 @@ ht-degree: 26%
 
 먼저, 스팸 폴더에 없는지 확인합니다.
 
-전자 메일을 찾을 수 없는 경우 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support)에 문의하십시오.
+전자 메일을 찾을 수 없는 경우 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.

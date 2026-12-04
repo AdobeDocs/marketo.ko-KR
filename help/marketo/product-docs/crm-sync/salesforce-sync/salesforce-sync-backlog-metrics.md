@@ -17,9 +17,9 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 7480399d10794264471d53430c733147060664e0
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1153'
+source-wordcount: '1147'
 ht-degree: 1%
 ---
 # Salesforce 동기화 백로그 지표  {#salesforce-sync-backlog-metrics}
@@ -103,9 +103,9 @@ ht-degree: 1%
 
 ## 동기화 백로그 관리 우수 사례 {#best-practices}
 
-**동기화 사용자에게 표시되는 필드**: 동기화에 표시되는 필드가 동기화되어야 하고 마케팅 노력에 가치가 있는지 확인하십시오. 마지막으로 수정된 타임스탬프를 업데이트하는 Salesforce의 레코드를 업데이트하면 동기화 백로그에 레코드가 대기열에 추가되며, 동기화하지 않는 필드의 경우 동기화 중인 더 중요한 필드가 느려질 수 있습니다. 불필요한 필드가 동기화 사용자에게 표시되지 않는 경우 해당 필드를 업데이트하면 업데이트보다 훨씬 빠른 건너뛰기가 발생합니다. Salesforce 관리자와 함께 [모범 사례를 검토](https://experienceleaguecommunities.adobe.com/adobe-marketo-engage-general-27/best-practices-for-determining-which-fields-to-sync-with-marketo-161224?profile.language=ko&lang=ko){target="_blank"}하고 Marketo 동기화 사용자에게 표시되는 필드를 업데이트합니다.
+**동기화 사용자에게 표시되는 필드**: 동기화에 표시되는 필드가 동기화되어야 하고 마케팅 노력에 가치가 있는지 확인하십시오. 마지막으로 수정된 타임스탬프를 업데이트하는 Salesforce의 레코드를 업데이트하면 동기화 백로그에 레코드가 대기열에 추가되며, 동기화하지 않는 필드의 경우 동기화 중인 더 중요한 필드가 느려질 수 있습니다. 불필요한 필드가 동기화 사용자에게 표시되지 않는 경우 해당 필드를 업데이트하면 업데이트보다 훨씬 빠른 건너뛰기가 발생합니다. Salesforce 관리자와 함께 [모범 사례를 검토](https://experienceleaguecommunities.adobe.com/adobe-marketo-engage-general-27/best-practices-for-determining-which-fields-to-sync-with-marketo-161224?lang=ko){target="_blank"}하고 Marketo 동기화 사용자에게 표시되는 필드를 업데이트합니다.
 
-**불필요한 레코드를 숨기거나 필터링합니다**: 레코드를 마케팅 가능하지 않은 경우 동기화 리소스를 낭비할 수 있습니다. 동기화 사용자가 이를 볼 수 없다면 동기화하려는 리소스를 낭비하지 않습니다. [Marketo Engage 지원](https://nation.marketo.com/t5/support/ct-p/Support#_blank){target="_blank"}에서는 추가 조건에 따라 레코드가 동기화되지 않도록 동기화 필터를 설정할 수 있습니다. 사용자 지정 동기화 필터 [을(를) 설정하는 방법에 대한 자세한 내용은 여기에서 &#x200B;](https://nation.marketo.com/t5/product-blogs/instructions-for-creating-a-custom-sync-rule/ba-p/242758){target="_blank"}을(를) 참조하십시오. Salesforce 내의 인덱스 필드를 사용하는 것이 좋습니다(자세한 내용은 Salesforce에 문의).
+**불필요한 레코드를 숨기거나 필터링합니다**: 레코드를 마케팅 가능하지 않은 경우 동기화 리소스를 낭비할 수 있습니다. 동기화 사용자가 이를 볼 수 없다면 동기화하려는 리소스를 낭비하지 않습니다. [Marketo Engage 지원](https://experienceleague.adobe.com/support/v2/?lang=ko#_blank){target="_blank"}에서는 추가 조건에 따라 레코드가 동기화되지 않도록 동기화 필터를 설정할 수 있습니다. 사용자 지정 동기화 필터 [을(를) 설정하는 방법에 대한 자세한 내용은 여기에서 &#x200B;](https://nation.marketo.com/t5/product-blogs/instructions-for-creating-a-custom-sync-rule/ba-p/242758){target="_blank"}을(를) 참조하십시오. Salesforce 내의 인덱스 필드를 사용하는 것이 좋습니다(자세한 내용은 Salesforce에 문의).
 
 **중요하지 않은 시간에 일괄 업데이트를 예약합니다**: 데이터 동기화 패턴을 검토하여 중요하지 않은 기간을 식별하십시오. 가능한 경우 이러한 중요하지 않은 기간에 대량 업데이트를 예약할 수 있는지 검토합니다.
 
@@ -117,4 +117,4 @@ ht-degree: 1%
 
 **동기화 오류 검토**: 예외 처리로 인해 동기화 속도가 느려질 수 있습니다. 사용자 알림을 검토하고 오류를 해결하면 동기화 상태를 개선할 수 있습니다.
 
-**지원에 문의**: 위의 모든 모범 사례를 따르고 있지만 여전히 많은 백로그가 발생하는 경우 [Marketo Engage 지원 센터](https://nation.marketo.com/t5/support/ct-p/Support#_blank){target="_blank"}에 문의하십시오.
+**지원에 문의**: 위의 모든 모범 사례를 따르고 있지만 여전히 많은 백로그가 발생하는 경우 [Marketo Engage 지원 센터](https://experienceleague.adobe.com/support/v2/?lang=ko#_blank){target="_blank"}에 문의하십시오.

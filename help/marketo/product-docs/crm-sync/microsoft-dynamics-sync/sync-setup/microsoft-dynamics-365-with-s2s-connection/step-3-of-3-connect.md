@@ -14,10 +14,10 @@ feature_v2:
 subfeature_v2:
   - id: d5c7388a-594e-4d15-9b39-98d6ce479e8b
     internal-label: Microsoft Dynamics
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '447'
-ht-degree: 2%
+source-wordcount: '444'
+ht-degree: 1%
 ---
 # 3단계/3: Marketo 솔루션을 서버 간 연결에 연결 {#step-3-of-3-connect-microsoft-dynamics-with-marketo-solution-s2s}
 
@@ -34,7 +34,7 @@ ht-degree: 2%
 
 >[!IMPORTANT]
 >
->기본 인증에서 [!DNL OAuth]&#x200B;(으)로 업그레이드하는 경우 [Marketo 지원](https://nation.marketo.com/t5/support/ct-p/Support)에 연락하여 추가 매개 변수를 업데이트해야 합니다. 이 기능을 활성화하면 새 자격 증명을 입력하고 동기화를 다시 활성화할 때까지 동기화가 일시적으로 중지됩니다. 이전 인증 모드로 되돌리려는 경우 기능을 비활성화할 수 있습니다(2022년 4월까지).
+>기본 인증에서 [!DNL OAuth]&#x200B;(으)로 업그레이드하는 경우 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 연락하여 추가 매개 변수를 업데이트해야 합니다. 이 기능을 활성화하면 새 자격 증명을 입력하고 동기화를 다시 활성화할 때까지 동기화가 일시적으로 중지됩니다. 이전 인증 모드로 되돌리려는 경우 기능을 비활성화할 수 있습니다(2022년 4월까지).
 
 >[!NOTE]
 >

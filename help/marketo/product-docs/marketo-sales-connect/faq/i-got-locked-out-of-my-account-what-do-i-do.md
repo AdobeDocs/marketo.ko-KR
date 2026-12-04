@@ -11,11 +11,11 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '77'
-ht-degree: 28%
+source-wordcount: '74'
+ht-degree: 29%
 ---
 # 내 계정이 잠겼습니다. 어떻게 잠금을 해제합니까? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-로그인 시도 횟수를 초과한 경우 계정에서 잠깁니다. 잠금을 해제하려면 [Marketo 지원 센터](https://nation.marketo.com/t5/Support/ct-p/Support#)에 문의하십시오.
+로그인 시도 횟수를 초과한 경우 계정에서 잠깁니다. 잠금을 해제하려면 [Marketo 지원 센터](https://experienceleague.adobe.com/support/v2/?lang=ko#)에 문의하십시오.

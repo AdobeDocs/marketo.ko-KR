@@ -4,10 +4,10 @@ title: 프로필 관리
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '279'
-ht-degree: 4%
+source-wordcount: '276'
+ht-degree: 2%
 ---
 # 프로필 관리 {#manage-your-profile}
 
@@ -27,7 +27,7 @@ ht-degree: 4%
 
 >[!NOTE]
 >
->이메일 주소가 보기 전용으로 설정되어 있습니다. 변경도 필요한 경우 [Marketo 지원](https://nation.marketo.com/t5/Support/ct-p/Support)에 문의하십시오.
+>이메일 주소가 보기 전용으로 설정되어 있습니다. 변경도 필요한 경우 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.
 
 이 섹션에서 암호를 변경할 수도 있습니다. 단계는 이 문서에 요약되어 있습니다.
 
