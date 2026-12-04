@@ -35,7 +35,7 @@ ht-degree: 11%
 
 >[!CAUTION]
 >
->작업 영역과 개인 파티션은 복잡할 수 있습니다. 설정하는 데 도움이 필요하면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/){target="_blank"}에 문의하십시오.
+>작업 영역과 개인 파티션은 복잡할 수 있습니다. 설정하는 데 도움이 필요하면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko){target="_blank"}에 문의하십시오.
 
 1. 내 Marketo에서 **[!UICONTROL Admin]**&#x200B;을(를) 클릭합니다.
 

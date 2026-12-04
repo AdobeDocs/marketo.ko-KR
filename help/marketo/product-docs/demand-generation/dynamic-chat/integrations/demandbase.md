@@ -42,7 +42,7 @@ Demandbase 사용자는 Dynamic Chat에서 Demandbase 사용자 속성을 사용
 
 1. _복사_ 아이콘을 사용하여 페이지 하단에 있는 API 토큰 문자열을 복사합니다.
 
-1. [Marketo 지원](https://experienceleague.adobe.com/support/v2/)을 사용하여 티켓을 제출하고 API 토큰 문자열을 제공하여 Demandbase 통합을 활성화하십시오.
+1. [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)을 사용하여 티켓을 제출하고 API 토큰 문자열을 제공하여 Demandbase 통합을 활성화하십시오.
 
 >[!NOTE]
 >

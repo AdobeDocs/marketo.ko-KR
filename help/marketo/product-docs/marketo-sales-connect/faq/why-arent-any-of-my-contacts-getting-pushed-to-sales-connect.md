@@ -18,4 +18,4 @@ ht-degree: 12%
 ---
 # 내 연락처가 [!DNL Sales Connect]&#x200B;(으)로 푸시되지 않는 이유는 무엇입니까? {#why-arent-any-of-my-contacts-getting-pushed-to-sales-connect}
 
-연락처가 푸시되지 않은 경우 [!DNL Salesforce] 연결이 잘못되었을 수 있습니다. [[!DNL Salesforce] 설정](https://toutapp.com/login)&#x200B;(으)로 이동한 다음 연결을 끊고 다시 연결합니다. 완전히 재설정하는 데 20분 정도 소요됩니다. 그 후에도 여전히 0이면 [서비스 케이스를 제출하세요](https://experienceleague.adobe.com/support/v2/#).
+연락처가 푸시되지 않은 경우 [!DNL Salesforce] 연결이 잘못되었을 수 있습니다. [[!DNL Salesforce] 설정](https://toutapp.com/login)&#x200B;(으)로 이동한 다음 연결을 끊고 다시 연결합니다. 완전히 재설정하는 데 20분 정도 소요됩니다. 그 후에도 여전히 0이면 [서비스 케이스를 제출하세요](https://experienceleague.adobe.com/support/v2/?lang=ko#).

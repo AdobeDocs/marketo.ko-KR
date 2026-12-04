@@ -18,4 +18,4 @@ ht-degree: 29%
 ---
 # 내 계정이 잠겼습니다. 어떻게 잠금을 해제합니까? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-로그인 시도 횟수를 초과한 경우 계정에서 잠깁니다. 잠금을 해제하려면 [Marketo 지원 센터](https://experienceleague.adobe.com/support/v2/#)에 문의하십시오.
+로그인 시도 횟수를 초과한 경우 계정에서 잠깁니다. 잠금을 해제하려면 [Marketo 지원 센터](https://experienceleague.adobe.com/support/v2/?lang=ko#)에 문의하십시오.

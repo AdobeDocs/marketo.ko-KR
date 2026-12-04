@@ -17,4 +17,4 @@ ht-degree: 34%
 ---
 # 내 계정이 잠겼습니다. 어떻게 잠금을 해제합니까? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-지금은 [Marketo 지원](https://experienceleague.adobe.com/support/v2/#)에 연락하는 것만으로 계정 잠금을 해제할 수 있습니다.
+지금은 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko#)에 연락하는 것만으로 계정 잠금을 해제할 수 있습니다.

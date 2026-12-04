@@ -27,7 +27,7 @@ ht-degree: 3%
 
 >[!PREREQUISITES]
 >
->* Adobe 계정 팀(계정 관리자)에 MSI 작업이 Marketo Engage 계정에 대해 활성화되었는지 확인합니다(계정 관리자가 없는 경우 [Marketo 지원 센터](https://experienceleague.adobe.com/support/v2/){target="_blank"}에 문의).
+>* Adobe 계정 팀(계정 관리자)에 MSI 작업이 Marketo Engage 계정에 대해 활성화되었는지 확인합니다(계정 관리자가 없는 경우 [Marketo 지원 센터](https://experienceleague.adobe.com/support/v2/?lang=ko){target="_blank"}에 문의).
 >* Marketo/Salesforce 동기화를 설정해야 합니다.
 
 <table>

@@ -26,7 +26,7 @@ ht-degree: 2%
 
 >[!CAUTION]
 >
->[!DNL Dynamics] 동기화에 MFA(Multi-Factor Authentication)를 사용하도록 설정한 경우 [!DNL Dynamics]이(가) Marketo과 올바르게 동기화되도록 비활성화해야 합니다. 자세한 내용은 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.
+>[!DNL Dynamics] 동기화에 MFA(Multi-Factor Authentication)를 사용하도록 설정한 경우 [!DNL Dynamics]이(가) Marketo과 올바르게 동기화되도록 비활성화해야 합니다. 자세한 내용은 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.
 
 ## Marketo에서 동기화 유효성 검사 실행 {#run-validate-sync-in-marketo}
 

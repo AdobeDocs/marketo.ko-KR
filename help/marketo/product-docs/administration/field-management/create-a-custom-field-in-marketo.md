@@ -52,7 +52,7 @@ Marketo Engage에서 사용자 정의 필드를 만들어 데이터를 저장하
 
    >[!NOTE]
    >
-   >_회사_ 개체를 직접 선택할 수는 없지만 [Marketo 지원](https://experienceleague.adobe.com/support/v2/){target="_blank"}에 연락하여 요청할 수 있습니다.
+   >_회사_ 개체를 직접 선택할 수는 없지만 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko){target="_blank"}에 연락하여 요청할 수 있습니다.
 
 1. 필드 _[!UICONTROL Type]_&#x200B;을(를) 선택합니다. 이렇게 하면 Marketo의 스마트 목록 및 양식에서 렌더링되는 방법이 변경됩니다.
 

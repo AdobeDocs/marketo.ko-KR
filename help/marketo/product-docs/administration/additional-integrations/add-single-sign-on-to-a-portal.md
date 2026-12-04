@@ -79,7 +79,7 @@ SSO는 기본적으로 비활성화되어 있습니다. 다음 단계에 따라 
 
    >[!NOTE]
    >
-   >**[!UICONTROL Admin]**&#x200B;에 **[!UICONTROL Single Sign-On]**&#x200B;이(가) 표시되지 않으면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/){target="_blank"}에 문의하십시오.
+   >**[!UICONTROL Admin]**&#x200B;에 **[!UICONTROL Single Sign-On]**&#x200B;이(가) 표시되지 않으면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko){target="_blank"}에 문의하십시오.
 
 1. **[!UICONTROL SAML Settings]** 섹션 아래에서 **[!UICONTROL Edit]**&#x200B;을(를) 클릭합니다.
 

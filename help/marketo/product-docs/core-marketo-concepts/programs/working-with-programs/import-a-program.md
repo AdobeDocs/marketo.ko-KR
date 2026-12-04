@@ -63,7 +63,7 @@ ht-degree: 2%
    >
    >* 프로그램 가져오기는 프로그램 가져오기 권한이 활성화된 역할이 있는 사용자만 사용할 수 있습니다. [사용자 역할 및 권한 관리](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}에 대해 자세히 알아보세요.
    >
-   >* 샌드박스 계정을 실시간 구독에 연결하려면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/){target="_blank"}에 문의하세요.
+   >* 샌드박스 계정을 실시간 구독에 연결하려면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko){target="_blank"}에 문의하세요.
 
 1. 가져올 Marketo **[!UICONTROL Subscription]** 및 프로그램을 선택하십시오. **[!UICONTROL Next]**&#x200B;를 클릭합니다.
 

@@ -26,4 +26,4 @@ ht-degree: 11%
 
 1. 연결을 끊은 후 **[!UICONTROL Connect to Google]**&#x200B;을(를) 클릭합니다.
 
-   다시 연결되면 Gmail로 돌아가서 페이지를 새로 고친 후 이메일을 다시 보내십시오. 그래도 작동하지 않으면 [티켓을 제출](https://experienceleague.adobe.com/support/v2/)하여 지원 팀에 문의하세요.
+   다시 연결되면 Gmail로 돌아가서 페이지를 새로 고친 후 이메일을 다시 보내십시오. 그래도 작동하지 않으면 [티켓을 제출](https://experienceleague.adobe.com/support/v2/?lang=ko)하여 지원 팀에 문의하세요.

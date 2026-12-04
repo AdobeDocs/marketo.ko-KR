@@ -37,4 +37,4 @@ ht-degree: 10%
 
    >[!NOTE]
    >
-   >인스턴스에 [!UICONTROL Disable Sync] 단추가 표시되지 않으면 [Marketo 지원 센터](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.
+   >인스턴스에 [!UICONTROL Disable Sync] 단추가 표시되지 않으면 [Marketo 지원 센터](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.

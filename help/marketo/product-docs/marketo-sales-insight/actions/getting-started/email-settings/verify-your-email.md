@@ -41,4 +41,4 @@ ht-degree: 6%
 
 >[!NOTE]
 >
->확인 이메일을 받지 못한 경우 스팸 폴더를 확인하십시오. 없는 경우 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.
+>확인 이메일을 받지 못한 경우 스팸 폴더를 확인하십시오. 없는 경우 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.

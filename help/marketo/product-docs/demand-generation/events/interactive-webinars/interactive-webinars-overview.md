@@ -32,7 +32,7 @@ ht-degree: 86%
 
 >[!IMPORTANT]
 >
->Adobe Connect에서 제공하는 대화형 웨비나는 Adobe Connect에 기본적으로 통합되어 있는 기능입니다. 대화형 웨비나 사용에는 추가 약관이 적용됩니다. 계약을 검토하거나 [Adobe에 문의](https://experienceleague.adobe.com/support/v2/){target="_blank"}하여 추가 사용 약관에 대해 알아보십시오.
+>Adobe Connect에서 제공하는 대화형 웨비나는 Adobe Connect에 기본적으로 통합되어 있는 기능입니다. 대화형 웨비나 사용에는 추가 약관이 적용됩니다. 계약을 검토하거나 [Adobe에 문의](https://experienceleague.adobe.com/support/v2/?lang=ko){target="_blank"}하여 추가 사용 약관에 대해 알아보십시오.
 
 ## 대화형 웨비나란 무엇입니까? {#what-is-interactive-webinars}
 

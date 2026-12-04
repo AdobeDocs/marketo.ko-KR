@@ -101,7 +101,7 @@ Marketo 관리자는 [!DNL Sales Insight]에서 특정 권한을 가집니다. �
 
 **토큰 만료:**
 
-토큰 만료는 기능 관리자에서 제어합니다. 활성화/비활성화하려면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하세요. 활성화되면 모든 Marketo 토큰이 10분 내에 만료됩니다. 비활성화하면 Marketo 토큰이 만료되지 않습니다.
+토큰 만료는 기능 관리자에서 제어합니다. 활성화/비활성화하려면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하세요. 활성화되면 모든 Marketo 토큰이 10분 내에 만료됩니다. 비활성화하면 Marketo 토큰이 만료되지 않습니다.
 
 토큰 만료를 활성화하기 전에 생성된 토큰은 유효성 검사에 필요한 만료 시간이 없으므로 현재 기능이 활성화되어 있더라도 만료되지 않습니다.
 

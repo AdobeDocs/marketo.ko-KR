@@ -75,7 +75,7 @@ Salesforce 프로덕션 계정으로 작업 인스턴스를 활성화해야 합�
 
 ## 작업 인스턴스가 Salesforce 샌드박스와 호환되도록 변환되도록 요청 {#request-your-actions-instance-be-converted}
 
-1. 새 Sales Insight 작업 인스턴스가 Salesforce 샌드박스와 호환되도록 구성되도록 요청하려면 [Marketo Engage 지원](https://experienceleague.adobe.com/support/v2/){target="_blank"}에 문의하십시오.
+1. 새 Sales Insight 작업 인스턴스가 Salesforce 샌드박스와 호환되도록 구성되도록 요청하려면 [Marketo Engage 지원](https://experienceleague.adobe.com/support/v2/?lang=ko){target="_blank"}에 문의하십시오.
 
 1. toutapp.com/login 페이지의 &quot;Salesforce으로 로그인&quot; 단추를 사용하여 로그인하여 모든 것이 올바르게 구성되어 있는지 테스트합니다.
 

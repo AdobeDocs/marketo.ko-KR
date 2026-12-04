@@ -49,7 +49,7 @@ Marketo 샌드박스가 프로덕션 인스턴스에 이미 동기화된 경우 
 
 ## 인스턴스 복사 {#instance-copy}
 
-샌드박스를 채울 일회성 인스턴스 사본을 요청하는 지원 사례를 제출할 수 있습니다. 그러나 인스턴스 복사는 _모든 항목_&#x200B;을 가져오지 않습니다. 자세한 내용은 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.
+샌드박스를 채울 일회성 인스턴스 사본을 요청하는 지원 사례를 제출할 수 있습니다. 그러나 인스턴스 복사는 _모든 항목_&#x200B;을 가져오지 않습니다. 자세한 내용은 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.
 
 >[!NOTE]
 >

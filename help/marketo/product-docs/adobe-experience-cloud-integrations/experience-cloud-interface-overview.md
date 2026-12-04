@@ -70,7 +70,7 @@ _are_&#x200B;이(가) 이미 Adobe Experience Cloud 제품에 로그인한 경�
 
 **Experience Cloud 인터페이스를 통해 [!DNL Marketo Engage]에 로그인할 수 없습니다. 문제가 무엇입니까?**
 
-Adobe Experience Cloud에 로그인할 수 있지만 “페이지 로드 실패” 오류가 표시되는 경우 [!DNL Marketo Engage]측에 문제가 있을 수 있습니다. 도움이 필요하면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.
+Adobe Experience Cloud에 로그인할 수 있지만 “페이지 로드 실패” 오류가 표시되는 경우 [!DNL Marketo Engage]측에 문제가 있을 수 있습니다. 도움이 필요하면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.
 
 **사용자 기록, 글로벌 검색, Marketo 알림, 작업 트레이는 어디로 이동했습니까?**
 

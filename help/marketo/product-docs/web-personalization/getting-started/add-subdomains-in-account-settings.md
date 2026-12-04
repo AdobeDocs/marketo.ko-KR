@@ -49,4 +49,4 @@ ht-degree: 4%
 
    >[!NOTE]
    >
-   >계정에 _기본_ 도메인을 추가하려면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.
+   >계정에 _기본_ 도메인을 추가하려면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.

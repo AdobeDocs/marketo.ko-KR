@@ -35,7 +35,7 @@ ht-degree: 3%
 
 >[!NOTE]
 >
->이메일 주소가 보기 전용으로 설정되어 있습니다. 변경도 필요한 경우 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.
+>이메일 주소가 보기 전용으로 설정되어 있습니다. 변경도 필요한 경우 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.
 
 이 섹션에서 암호를 변경할 수도 있습니다. 단계는 이 문서에 요약되어 있습니다.
 

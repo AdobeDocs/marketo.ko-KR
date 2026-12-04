@@ -25,7 +25,7 @@ ht-degree: 2%
 >[!CAUTION]
 >
 >* 초기 동기화가 완료되기 전에 사용자 지정 엔티티 동기화를 활성화하지 마십시오. 초기 동기화가 완료되면 이메일로 알림을 받게 됩니다.
->* [!DNL Dynamics] 동기화에 MFA(Multi-Factor Authentication)를 사용하도록 설정한 경우 [!DNL Dynamics]이(가) Marketo과 올바르게 동기화되도록 비활성화해야 합니다. 자세한 내용은 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.
+>* [!DNL Dynamics] 동기화에 MFA(Multi-Factor Authentication)를 사용하도록 설정한 경우 [!DNL Dynamics]이(가) Marketo과 올바르게 동기화되도록 비활성화해야 합니다. 자세한 내용은 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.
 
 >[!NOTE]
 >

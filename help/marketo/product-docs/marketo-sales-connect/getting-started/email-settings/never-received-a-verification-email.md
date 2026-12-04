@@ -22,4 +22,4 @@ ht-degree: 16%
 
 먼저, 스팸 폴더에 없는지 확인합니다.
 
-전자 메일을 찾을 수 없는 경우 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.
+전자 메일을 찾을 수 없는 경우 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.

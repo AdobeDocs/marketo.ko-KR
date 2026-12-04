@@ -47,7 +47,7 @@ ht-degree: 34%
 
 +++이메일 디자이너 액세스 방법을 알아보십시오.
 
-이메일 Designer에 액세스하려면 Marketo Engage 구독을 [Adobe IMS(Identity Management System)](https://experienceleague.adobe.com/ko/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)&#x200B;(으)로 마이그레이션해야 합니다. 아직 마이그레이션되지 않은 경우 Adobe 계정 팀(계정 관리자) 또는 [Marketo 지원](https://experienceleague.adobe.com/support/v2/)에 문의하십시오.
+이메일 Designer에 액세스하려면 Marketo Engage 구독을 [Adobe IMS(Identity Management System)](https://experienceleague.adobe.com/ko/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)&#x200B;(으)로 마이그레이션해야 합니다. 아직 마이그레이션되지 않은 경우 Adobe 계정 팀(계정 관리자) 또는 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko)에 문의하십시오.
 
 ### 사용자 추가 {#add-users}
 

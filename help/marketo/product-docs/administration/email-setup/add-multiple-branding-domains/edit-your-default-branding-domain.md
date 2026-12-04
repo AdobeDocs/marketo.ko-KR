@@ -56,4 +56,4 @@ ht-degree: 8%
 
 >[!NOTE]
 >
->기존 SSL을 업데이트하거나 제거해야 하는 경우 [Marketo 지원](https://experienceleague.adobe.com/support/v2/){target="_blank"}에 문의하십시오.
+>기존 SSL을 업데이트하거나 제거해야 하는 경우 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko){target="_blank"}에 문의하십시오.

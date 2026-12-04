@@ -36,7 +36,7 @@ ht-degree: 5%
 
 ## [!DNL Sales Connect] 및 [!DNL Highspot] 통합 사용 {#enabling-the-sales-connect-and-highspot-integration}
 
-팀에 대해 [!DNL Highspot] 통합을 사용하려면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/#)에 문의하십시오.
+팀에 대해 [!DNL Highspot] 통합을 사용하려면 [Marketo 지원](https://experienceleague.adobe.com/support/v2/?lang=ko#)에 문의하십시오.
 
 ## 통합 사용 방법 {#how-to-use-the-integration}
 
