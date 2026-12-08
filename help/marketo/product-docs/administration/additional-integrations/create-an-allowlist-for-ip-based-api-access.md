@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: ad29d8756575ff30997e6bfcf65409e60058e8a6
 workflow-type: tm+mt
 source-wordcount: '126'
 ht-degree: 16%
@@ -30,8 +30,6 @@ ht-degree: 16%
 >**관리자 권한 필요**
 
 1. 내 Marketo에서 **[!UICONTROL Admin]**&#x200B;을(를) 클릭합니다.
-
-   ![](assets/create-an-allowlist-for-ip-based-api-access-1.png)
 
 1. **[!UICONTROL Web Services]**&#x200B;를 클릭합니다.
 
