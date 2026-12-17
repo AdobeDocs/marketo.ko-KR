@@ -26,7 +26,7 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
+source-git-commit: fc991156654611de1bb40218eed4576fe29edd85
 workflow-type: tm+mt
 source-wordcount: '604'
 ht-degree: 9%
@@ -49,7 +49,7 @@ Adobe Dynamic Chat에 대한 릴리스 정보는 [여기에서 확인](/help/mar
    <th style="width:25%">설명서</th>
   </tr>
   <tr>
-   <td><strong>개인 수준의 전자 메일 추적</strong>: 개인 수준 전자 메일 추적 재정의를 사용하면 개별 사용자에 대한 전자 메일 열기 및 클릭 추적을 제어할 수 있습니다. 동의 및 개인 정보 보호 요구 사항을 지원합니다.</td>
+   <td><strong>개인 수준의 전자 메일 추적</strong>: 개인 수준 전자 메일 추적 재정의를 사용하면 개별 사용자에 대한 전자 메일 열기 및 클릭 추적을 제어하여 동의 및 개인 정보 보호 요구 사항을 지원할 수 있습니다.</td>
    <td>릴리스됨</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">개인 수준에서 이메일 추적</a></td>
   </tr>
