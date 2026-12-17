@@ -16,14 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: fc991156654611de1bb40218eed4576fe29edd85
 workflow-type: tm+mt
-source-wordcount: '174'
-ht-degree: 9%
+source-wordcount: '225'
+ht-degree: 7%
 ---
 # 정적 목록을 사용하여 세그먼트 만들기 {#create-a-segment-using-a-static-list}
 
 알려진 웹 방문자가 Marketo [정적 목록](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists.md) 중 하나에 있는지 여부에 따라 웹 사이트를 방문할 때 세그먼트화하십시오.
+
+>[!IMPORTANT]
+>
+>정적 목록 구성원 동기화가 공유 리소스입니다. 동기화가 10분마다 실행되도록 예약되어 있지만 멤버십 변경 사항이 RTP에 표시되는 데 최대 12시간이 걸릴 수 있습니다. 따라서 Marketo의 정적 목록에 사용자를 추가하거나 제거하는 작업이 RTP에 즉시 표시되지 않을 수 있습니다.
 
 1. **[!UICONTROL Segments]** 으로 이동합니다.
 
